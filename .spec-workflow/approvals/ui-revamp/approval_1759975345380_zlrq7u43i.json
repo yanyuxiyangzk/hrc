@@ -1,0 +1,12 @@
+{
+  "id": "approval_1759975345380_zlrq7u43i",
+  "title": "UI改造需求文档审批（ui-revamp）",
+  "filePath": ".spec-workflow/specs/ui-revamp/requirements.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-10-09T02:02:25.380Z",
+  "category": "spec",
+  "categoryName": "ui-revamp",
+  "response": "通过仪表板批准",
+  "respondedAt": "2025-10-09T02:19:08.304Z"
+}

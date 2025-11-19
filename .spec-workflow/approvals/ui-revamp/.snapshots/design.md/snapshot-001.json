@@ -1,0 +1,16 @@
+{
+  "id": "snapshot_1759975356786_d8cagkb1i",
+  "approvalId": "approval_1759975356750_ugh0efh87",
+  "approvalTitle": "UI改造技术设计文档审批（ui-revamp）",
+  "version": 1,
+  "timestamp": "2025-10-09T02:02:36.786Z",
+  "trigger": "initial",
+  "status": "pending",
+  "content": "# UI 改造技术设计（ui-revamp）\n\n## 技术栈与范围\n- Flutter Web（运行目录：`frontend`）\n- 主要改动：`lib/theme/`、`lib/providers/theme_provider.dart`、`lib/widgets/*`、`lib/screens/*`、`lib/main.dart`\n\n## 主题与色板\n- 在 `ThemeProvider` 中新增品牌主题：\n  - `ColorScheme`：\n    - `primary: Color(0xFFD4AF37)` 品牌金\n    - `surface: Color(0xFF222831)` 石墨黑\n    - `background: Color(0xFF0F1216)` 深背景（暗色）/ `0xFFF5F5F7`（浅色）\n    - `onPrimary: Colors.black`（浅色）/ `Colors.white`（暗色）\n  - 统一尺寸：`radius=16`、`shadowBlur=16`、`shadowSpread=0~2`、`duration=200ms`、`curve=Curves.easeOut`\n\n## 玻璃态导航（Glassmorphism）\n- 组件：`GlassNavBar`（新建 `lib/widgets/glass_nav_bar.dart`）\n- 技术实现：\n  - `ClipRRect` + `BackdropFilter(ImageFilter.blur(sigmaX: 20, sigmaY: 20))`\n  - 半透明层：`Colors.white.withOpacity(0.12)` + 边界高光线性渐变\n  - 滚动监听：根据滚动位置调整透明度与阴影高度\n\n## 金属压印标题（EmbossedTitle）\n- 组件：`EmbossedTitle`（新建 `lib/widgets/embossed_title.dart`）\n- 技术实现：\n  - 文本渐变：`ShaderMask` 或 `Paint` 渐变填充（品牌金到浅金）\n  - 压印效果：双层 `Shadow`（内阴影模拟用叠层）与轻微描边\n  - 动态光效：`AnimatedSwitcher`/`AnimatedOpacity` 控制微动\n\n## 动态光效（Glow / Shimmer）\n- 组件增强：`CommonButton`、图标与卡片统一增加光效能力\n- 技术实现：\n  - Glow：`BoxShadow(color: brandGold.withOpacity(0.25), blurRadius: 12)`，交互时过渡到更亮的值\n  - Shimmer：`Shimmer` 风格（自研轻量版或引入包），避免性能开销过大\n  - Motion：`ImplicitlyAnimatedWidget` 与 `AnimationController` 结合关键交互\n\n## 通用组件改造\n- `common_button.dart`：\n  - 采用品牌色渐变、圆角与光效，loading/disabled 状态统一\n- `common_form.dart`：\n  - 输入框玻璃态背景、聚焦高光、错误态红色提示与清除按钮\n- `card`/`dialog`：\n  - 半透明玻璃底板、投影与高光，支持深浅色\n\n## 页面改造\n- 登录页：\n  - 顶部 `EmbossedTitle` 与品牌徽标（圆形金属徽章）\n  - 表单与按钮采用玻璃与光效规范\n- 主界面/BottomNavigation：\n  - 使用 `GlassNavBar`，选中项有柔光与金属标签效果\n\n## 动效与系统设置\n- Respect 系统“减少动画”设置（`MediaQuery.of(context).disableAnimations` 或自定义开关）\n- 所有动效在该设置下降级为静态样式\n\n## 结构与目录\n- `lib/theme/brand_theme.dart`：集中定义色板、尺寸与通用样式变量\n- `lib/widgets/glass_nav_bar.dart`、`lib/widgets/embossed_title.dart`\n- `lib/providers/theme_provider.dart`：扩展主题模式与动效开关\n\n## 风险与规避\n- Web 上的模糊与阴影成本较高：控制 blur 阶段与面积，避免大面积高斯模糊\n- Shimmer 实现需轻量：可基于 `AnimatedGradient` 实现，避免持续重绘\n\n## 验收与度量\n- 首屏与导航稳定 60fps（Chrome DevTools Performance）\n- 明确对比度与暗色模式下的文本可读性\n- 登录与主导航视觉达到需求稿一致性",
+  "fileStats": {
+    "size": 3190,
+    "lines": 68,
+    "lastModified": "2025-10-09T01:59:53.181Z"
+  },
+  "comments": []
+}

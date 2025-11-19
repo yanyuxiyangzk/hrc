@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:41</text>
+  <g transform="translate(310, 16)">
+    <rect width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="22" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="44" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <circle cx="30" cy="0" r="6" stroke="#000000" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <g transform="translate(20, 62)">
+    <path d="M8 16L16 8L8 0" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="187.5" y="78" font-family="Arial" font-size="18" font-weight="bold" fill="#333333" text-anchor="middle">非遗资产上传</text>
+
+  <!-- 流程指示器 -->
+  <g transform="translate(30, 120)">
+    <!-- 步骤1：资产上传 (当前) -->
+    <circle cx="30" cy="20" r="12" fill="#1890FF"/>
+    <text x="30" y="25" font-family="Arial" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="30" y="45" font-family="Arial" font-size="10" fill="#1890FF" text-anchor="middle">资产上传</text>
+
+    <!-- 连接线 -->
+    <line x1="42" y1="20" x2="68" y2="20" stroke="#E5E6EB" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- 步骤2：认证评估 -->
+    <circle cx="80" cy="20" r="12" fill="#E5E6EB"/>
+    <text x="80" y="25" font-family="Arial" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="80" y="45" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">认证评估</text>
+
+    <!-- 连接线 -->
+    <line x1="92" y1="20" x2="118" y2="20" stroke="#E5E6EB" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- 步骤3：价值锚定 -->
+    <circle cx="130" cy="20" r="12" fill="#E5E6EB"/>
+    <text x="130" y="25" font-family="Arial" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="130" y="45" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">价值锚定</text>
+
+    <!-- 连接线 -->
+    <line x1="142" y1="20" x2="168" y2="20" stroke="#E5E6EB" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- 步骤4：生成通证 -->
+    <circle cx="180" cy="20" r="12" fill="#E5E6EB"/>
+    <text x="180" y="25" font-family="Arial" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="180" y="45" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">生成通证</text>
+
+    <!-- 连接线 -->
+    <line x1="192" y1="20" x2="218" y2="20" stroke="#E5E6EB" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- 步骤5：上链完成 -->
+    <circle cx="230" cy="20" r="12" fill="#E5E6EB"/>
+    <text x="230" y="25" font-family="Arial" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="230" y="45" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">上链完成</text>
+  </g>
+
+  <!-- 基本信息卡片 -->
+  <g transform="translate(20, 190)">
+    <rect width="335" height="200" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 2px 12px rgba(0, 0, 0, 0.06))"/>
+    <text x="20" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">基本信息</text>
+
+    <!-- 资产类型 -->
+    <g transform="translate(20, 40)">
+      <text x="0" y="15" font-family="Arial" font-size="13" fill="#666666">资产类型 *</text>
+      <rect y="20" width="295" height="40" rx="8" fill="#F8F9FA" stroke="#E8E8E8" stroke-width="1"/>
+      <text x="15" y="43" font-family="Arial" font-size="14" fill="#333333">苏绣</text>
+      <g transform="translate(270, 35)">
+        <path d="M5 10L10 15L15 10" stroke="#C9CDD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+
+    <!-- 资产名称 -->
+    <g transform="translate(20, 100)">
+      <text x="0" y="15" font-family="Arial" font-size="13" fill="#666666">资产名称 *</text>
+      <rect y="20" width="295" height="40" rx="8" fill="#F8F9FA" stroke="#E8E8E8" stroke-width="1"/>
+      <text x="15" y="43" font-family="Arial" font-size="14" fill="#86909C">请输入资产名称</text>
+    </g>
+
+    <!-- 资产年代 -->
+    <g transform="translate(20, 160)">
+      <text x="0" y="15" font-family="Arial" font-size="13" fill="#666666">制作年代</text>
+      <rect y="20" width="295" height="40" rx="8" fill="#F8F9FA" stroke="#E8E8E8" stroke-width="1"/>
+      <text x="15" y="43" font-family="Arial" font-size="14" fill="#86909C">请选择或输入年代</text>
+      <g transform="translate(270, 35)">
+        <path d="M5 10L10 15L15 10" stroke="#C9CDD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 图片上传卡片 -->
+  <g transform="translate(20, 410)">
+    <rect width="335" height="160" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 2px 12px rgba(0, 0, 0, 0.06))"/>
+    <text x="20" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">资产图片 *</text>
+    
+    <!-- 上传区域 -->
+    <g transform="translate(20, 35)">
+      <rect width="295" height="100" rx="8" fill="#FAFBFC" stroke="#E8E8E8" stroke-width="2" stroke-dasharray="6,6"/>
+      
+      <!-- 上传图标 -->
+      <g transform="translate(147.5, 50)">
+        <circle cx="0" cy="0" r="20" fill="#E6F7FF"/>
+        <path d="M-8 0L0 -8L8 0" stroke="#1890FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M0 -8L0 8" stroke="#1890FF" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      
+      <text x="147.5" y="85" font-family="Arial" font-size="13" fill="#1890FF" text-anchor="middle">点击上传或拖拽文件到此处</text>
+      <text x="147.5" y="105" font-family="Arial" font-size="11" fill="#86909C" text-anchor="middle">支持 JPG、PNG 格式，单张不超过 5MB</text>
+    </g>
+  </g>
+
+  <!-- 详细描述卡片 -->
+  <g transform="translate(20, 590)">
+    <rect width="335" height="100" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 2px 12px rgba(0, 0, 0, 0.06))"/>
+    <text x="20" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">详细描述</text>
+    
+    <!-- 描述输入框 -->
+    <g transform="translate(20, 35)">
+      <rect width="295" height="50" rx="8" fill="#F8F9FA" stroke="#E8E8E8" stroke-width="1"/>
+      <text x="15" y="20" font-family="Arial" font-size="13" fill="#86909C">请详细描述资产的工艺特点、历史背景、保存状况等...</text>
+      <text x="280" y="75" font-family="Arial" font-size="11" fill="#C9CDD4" text-anchor="end">0/500</text>
+    </g>
+  </g>
+
+  <!-- 提交按钮 -->
+  <g transform="translate(30, 720)">
+    <rect width="315" height="44" rx="22" fill="#1890FF"/>
+    <text x="157.5" y="28" font-family="Arial" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">提交资产信息</text>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="732" width="375" height="80" fill="#FFFFFF"/>
+  <g transform="translate(50 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <path d="M8 12L15 8L22 12V20H8V12Z" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">首页</text>
+  </g>
+  <g transform="translate(130 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <rect x="8" y="8" width="14" height="14" rx="2" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">市场</text>
+  </g>
+  <g transform="translate(210 752)">
+    <circle cx="15" cy="15" r="15" fill="#1890FF"/>
+    <path d="M8 15L22 15M15 8L15 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#1890FF" text-anchor="middle">资产</text>
+  </g>
+  <g transform="translate(290 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <circle cx="15" cy="10" r="4" fill="#86909C"/>
+    <rect x="12" y="18" width="6" height="6" rx="2" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle">我的</text>
+  </g>
+</svg>

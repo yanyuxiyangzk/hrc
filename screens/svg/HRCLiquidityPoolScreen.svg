@@ -1,0 +1,92 @@
+<svg width="375" height="812" viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+  
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="500">9:42</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+  
+  <!-- 导航栏 -->
+  <rect width="375" height="56" y="44" fill="#FFFFFF"/>
+  <path d="M24 68 L16 68 L16 76 L24 76 Z" fill="#000000"/>
+  <text x="187.5" y="76" font-family="Inter, sans-serif" font-size="18" fill="#000000" font-weight="600" text-anchor="middle">流动性池</text>
+  <rect x="335" y="63" width="24" height="24" rx="12" fill="#E5E7EB"/>
+  <text x="347" y="79" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="600" text-anchor="middle">?</text>
+  
+  <!-- 流动性池概览 -->
+  <rect x="24" y="116" width="327" height="112" rx="16" fill="#FFFFFF"/>
+  <text x="38" y="140" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">我的流动性总览</text>
+  <text x="38" y="170" font-family="Inter, sans-serif" font-size="28" fill="#000000" font-weight="600">¥12,456.78</text>
+  <text x="38" y="192" font-family="Inter, sans-serif" font-size="14" fill="#10B981" font-weight="500">+2.5% (24h)</text>
+  <rect x="242" y="154" width="100" height="40" rx="20" fill="#165DFF"/>
+  <text x="292" y="179" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">添加流动性</text>
+  
+  <!-- 流动性池列表 -->
+  <text x="38" y="248" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600">我的流动性池</text>
+  
+  <!-- SZC-WDC池 -->
+  <rect x="24" y="272" width="327" height="144" rx="16" fill="#FFFFFF"/>
+  <rect x="38" y="286" width="40" height="40" rx="20" fill="#ECFDF5"/>
+  <text x="58" y="312" font-family="Inter, sans-serif" font-size="18" fill="#10B981" font-weight="600" text-anchor="middle">池</text>
+  <text x="108" y="302" font-family="Inter, sans-serif" font-size="18" fill="#000000" font-weight="600">SZC-WDC池</text>
+  <text x="108" y="324" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">1:1 稳定币流动性池</text>
+  <text x="300" y="302" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600" text-anchor="end">¥8,321.45</text>
+  <text x="300" y="324" font-family="Inter, sans-serif" font-size="12" fill="#10B981" font-weight="500" text-anchor="end">占比 66.8%</text>
+  
+  <!-- 池内资产分布 -->
+  <text x="38" y="360" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">池内资产分布</text>
+  <rect x="38" y="366" width="295" height="4" rx="2" fill="#E5E7EB"/>
+  <rect x="38" y="366" width="147.5" height="4" rx="2" fill="#165DFF"/>
+  <text x="38" y="390" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">SZC: 50.00%</text>
+  <text x="187.5" y="390" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="middle">WDC: 50.00%</text>
+  <text x="333" y="390" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400" text-anchor="end">总流动性: 1,000,000 HKDG</text>
+  
+  <!-- 操作按钮 -->
+  <rect x="38" y="406" width="150" height="32" rx="16" fill="#F3F4F6"/>
+  <text x="113" y="426" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500" text-anchor="middle">添加流动性</text>
+  <rect x="215" y="406" width="150" height="32" rx="16" fill="#F3F4F6"/>
+  <text x="290" y="426" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500" text-anchor="middle">移除流动性</text>
+  
+  <!-- 收益信息 -->
+  <rect x="24" y="440" width="327" height="88" rx="16" fill="#FFFFFF" y="440"/>
+  <text x="38" y="464" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600">收益概览</text>
+  <rect x="38" y="480" width="150" height="56" rx="12" fill="#F3F4F6"/>
+  <text x="113" y="500" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="middle">今日收益</text>
+  <text x="113" y="520" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600" text-anchor="middle">¥32.56</text>
+  <rect x="215" y="480" width="150" height="56" rx="12" fill="#F3F4F6"/>
+  <text x="290" y="500" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400" text-anchor="middle">年化收益率</text>
+  <text x="290" y="520" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600" text-anchor="middle">4.8%</text>
+  
+  <!-- 其他流动性池入口 -->
+  <rect x="24" y="552" width="327" height="120" rx="16" fill="#FFFFFF"/>
+  <text x="38" y="576" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600">探索其他流动性池</text>
+  <text x="38" y="600" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">发现更多高收益稳定币流动性池</text>
+  <rect x="38" y="620" width="295" height="40" rx="20" fill="#E5E7EB"/>
+  <text x="185.5" y="645" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="500" text-anchor="middle">查看全部流动性池</text>
+  <path d="M315 641 L325 645 L315 649 Z" fill="#6B7280"/>
+  
+  <!-- 底部导航栏 -->
+  <rect x="0" y="736" width="375" height="76" fill="#FFFFFF"/>
+  <rect x="25" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="37.5" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="middle">市</text>
+  <text x="37.5" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="middle">市场</text>
+  
+  <rect x="109.375" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="121.875" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="middle">交</text>
+  <text x="121.875" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="middle">交易</text>
+  
+  <rect x="193.75" y="742" width="25" height="25" rx="12.5" fill="#165DFF"/>
+  <text x="206.25" y="760" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle">兑</text>
+  <text x="206.25" y="786" font-family="Inter, sans-serif" font-size="10" fill="#165DFF" font-weight="400" text-anchor="middle">兑换</text>
+  
+  <rect x="278.125" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="290.625" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="middle">池</text>
+  <text x="290.625" y="786" font-family="Inter, sans-serif" font-size="10" fill="#165DFF" font-weight="400" text-anchor="middle">流动性</text>
+  
+  <rect x="362.5" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="375" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="end" x="375-12.5">我</text>
+  <text x="375" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="end" x="375-12.5">我的</text>
+</svg>

@@ -1,0 +1,163 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 陶瓷背景渐变 -->
+  <defs>
+    <linearGradient id="ceramicBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFFAF0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FDF5E6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 陶瓷釉面渐变 -->
+    <linearGradient id="ceramicGlaze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E6E6FA;stop-opacity:0.9" />
+      <stop offset="30%" style="stop-color:#F0F8FF;stop-opacity:0.7" />
+      <stop offset="70%" style="stop-color:#F8F8FF;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#FFFAFA;stop-opacity:0.9" />
+    </linearGradient>
+    
+    <!-- 青花瓷蓝色渐变 -->
+    <linearGradient id="bluePattern" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#191970;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#4169E1;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#6495ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#87CEEB;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 陶瓷高光效果 -->
+    <radialGradient id="ceramicHighlight" cx="30%" cy="25%" r="40%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- 陶瓷阴影效果 -->
+    <radialGradient id="ceramicShadow" cx="70%" cy="75%" r="50%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="70%" style="stop-color:#000000;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.3" />
+    </radialGradient>
+    
+    <!-- 金边装饰渐变 -->
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#B8860B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFFFE0;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 陶土质感渐变 -->
+    <linearGradient id="clayTexture" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2691E;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#CD853F;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#F4A460;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="400" fill="url(#ceramicBg)"/>
+  
+  <!-- 陶土质感纹理 -->
+  <g opacity="0.4">
+    <ellipse cx="150" cy="100" rx="80" ry="15" fill="url(#clayTexture)" transform="rotate(-15 150 100)"/>
+    <ellipse cx="350" cy="150" rx="60" ry="12" fill="url(#clayTexture)" transform="rotate(20 350 150)"/>
+    <ellipse cx="550" cy="80" rx="70" ry="14" fill="url(#clayTexture)" transform="rotate(-10 550 80)"/>
+    <ellipse cx="650" cy="200" rx="50" ry="10" fill="url(#clayTexture)" transform="rotate(25 650 200)"/>
+  </g>
+  
+  <!-- 主要陶瓷花瓶 -->
+  <g transform="translate(300, 50)">
+    <!-- 花瓶主体 -->
+    <path d="M50 300 Q30 280 35 250 Q40 200 50 150 Q60 100 80 80 Q100 60 120 80 Q140 100 150 150 Q160 200 165 250 Q170 280 150 300 Z" 
+          fill="url(#ceramicGlaze)" stroke="url(#bluePattern)" stroke-width="2"/>
+    
+    <!-- 花瓶颈部 -->
+    <ellipse cx="100" cy="80" rx="20" ry="15" fill="url(#ceramicGlaze)" stroke="url(#bluePattern)" stroke-width="2"/>
+    
+    <!-- 花瓶口沿 -->
+    <ellipse cx="100" cy="75" rx="25" ry="8" fill="url(#goldTrim)" stroke="#B8860B" stroke-width="1"/>
+    
+    <!-- 青花瓷图案 - 牡丹花 -->
+    <g fill="url(#bluePattern)" opacity="0.8">
+      <!-- 花朵 -->
+      <circle cx="80" cy="180" r="12" fill="none" stroke="url(#bluePattern)" stroke-width="2"/>
+      <circle cx="85" cy="175" r="8" fill="none" stroke="url(#bluePattern)" stroke-width="1.5"/>
+      <circle cx="75" cy="185" r="6" fill="none" stroke="url(#bluePattern)" stroke-width="1"/>
+      
+      <!-- 叶子 -->
+      <path d="M95 190 Q105 185 110 195 Q105 205 95 200 Q90 195 95 190" 
+            fill="none" stroke="url(#bluePattern)" stroke-width="1.5"/>
+      <path d="M65 170 Q55 165 50 175 Q55 185 65 180 Q70 175 65 170" 
+            fill="none" stroke="url(#bluePattern)" stroke-width="1.5"/>
+      
+      <!-- 藤蔓装饰 -->
+      <path d="M60 200 Q80 210 100 200 Q120 190 140 200" 
+            fill="none" stroke="url(#bluePattern)" stroke-width="1" stroke-dasharray="3,2"/>
+    </g>
+    
+    <!-- 陶瓷高光效果 -->
+    <ellipse cx="70" cy="120" rx="15" ry="40" fill="url(#ceramicHighlight)" opacity="0.6"/>
+    
+    <!-- 陶瓷阴影效果 -->
+    <ellipse cx="130" cy="200" rx="20" ry="60" fill="url(#ceramicShadow)" opacity="0.4"/>
+  </g>
+  
+  <!-- 左侧小陶罐 -->
+  <g transform="translate(100, 200)">
+    <ellipse cx="40" cy="80" rx="35" ry="45" fill="url(#ceramicGlaze)" stroke="url(#bluePattern)" stroke-width="1.5"/>
+    <ellipse cx="40" cy="65" rx="20" ry="8" fill="url(#goldTrim)"/>
+    
+    <!-- 简单青花图案 -->
+    <circle cx="40" cy="80" r="15" fill="none" stroke="url(#bluePattern)" stroke-width="1" opacity="0.7"/>
+    <circle cx="40" cy="80" r="8" fill="none" stroke="url(#bluePattern)" stroke-width="0.8" opacity="0.7"/>
+    
+    <!-- 高光 -->
+    <ellipse cx="30" cy="70" rx="8" ry="15" fill="url(#ceramicHighlight)" opacity="0.5"/>
+  </g>
+  
+  <!-- 右侧茶杯 -->
+  <g transform="translate(550, 250)">
+    <!-- 杯身 -->
+    <path d="M20 60 Q15 50 20 40 Q30 30 50 30 Q70 30 80 40 Q85 50 80 60 Q75 70 50 70 Q25 70 20 60" 
+          fill="url(#ceramicGlaze)" stroke="url(#bluePattern)" stroke-width="1.5"/>
+    
+    <!-- 杯把手 -->
+    <path d="M80 45 Q95 40 100 50 Q95 60 80 55" 
+          fill="none" stroke="url(#bluePattern)" stroke-width="2"/>
+    
+    <!-- 杯口金边 -->
+    <ellipse cx="50" cy="35" rx="30" ry="5" fill="url(#goldTrim)"/>
+    
+    <!-- 茶杯图案 -->
+    <g fill="none" stroke="url(#bluePattern)" stroke-width="1" opacity="0.8">
+      <path d="M35 45 Q45 40 55 45"/>
+      <path d="M30 55 Q50 50 70 55"/>
+    </g>
+    
+    <!-- 高光效果 -->
+    <ellipse cx="40" cy="40" rx="6" ry="10" fill="url(#ceramicHighlight)" opacity="0.6"/>
+  </g>
+  
+  <!-- 传统印章装饰 -->
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="60" height="60" fill="#8B0000" rx="5"/>
+    <rect x="5" y="5" width="50" height="50" fill="none" stroke="#FFD700" stroke-width="2" rx="3"/>
+    
+    <!-- 印章文字 (陶瓷) -->
+    <g fill="#FFD700" font-family="serif" font-size="16" text-anchor="middle">
+      <text x="30" y="25">陶</text>
+      <text x="30" y="45">瓷</text>
+    </g>
+  </g>
+  
+  <!-- 装饰性云纹 -->
+  <g fill="none" stroke="url(#bluePattern)" stroke-width="1.5" opacity="0.3">
+    <path d="M650 100 Q670 90 690 100 Q710 110 730 100 Q750 90 770 100"/>
+    <path d="M650 320 Q670 310 690 320 Q710 330 730 320 Q750 310 770 320"/>
+    <path d="M50 350 Q70 340 90 350 Q110 360 130 350"/>
+  </g>
+  
+  <!-- 整体光泽效果 -->
+  <rect width="800" height="400" fill="url(#ceramicHighlight)" opacity="0.1"/>
+  
+  <!-- 底部阴影 -->
+  <ellipse cx="400" cy="380" rx="300" ry="15" fill="url(#ceramicShadow)" opacity="0.2"/>
+</svg>

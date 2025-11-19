@@ -1,0 +1,226 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 古琴背景渐变 -->
+  <defs>
+    <linearGradient id="woodBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#CD853F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DEB887;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 古琴木纹渐变 -->
+    <linearGradient id="woodGrain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#654321;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#8B4513;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- 琴弦金属渐变 -->
+    <linearGradient id="stringMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C0C0C0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#E6E6FA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 音符金色渐变 -->
+    <linearGradient id="noteGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B8860B;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFFFE0;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 木材高光效果 -->
+    <radialGradient id="woodHighlight" cx="30%" cy="25%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- 木材阴影效果 -->
+    <radialGradient id="woodShadow" cx="70%" cy="75%" r="60%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="70%" style="stop-color:#000000;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.3" />
+    </radialGradient>
+    
+    <!-- 音波效果 -->
+    <radialGradient id="soundWave" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="400" fill="url(#woodBg)"/>
+  
+  <!-- 木纹纹理效果 -->
+  <g opacity="0.6">
+    <ellipse cx="200" cy="100" rx="150" ry="20" fill="url(#woodGrain)" transform="rotate(-5 200 100)"/>
+    <ellipse cx="400" cy="180" rx="180" ry="25" fill="url(#woodGrain)" transform="rotate(3 400 180)"/>
+    <ellipse cx="600" cy="120" rx="120" ry="18" fill="url(#woodGrain)" transform="rotate(-8 600 120)"/>
+    <ellipse cx="300" cy="300" rx="160" ry="22" fill="url(#woodGrain)" transform="rotate(6 300 300)"/>
+  </g>
+  
+  <!-- 主要古琴 -->
+  <g transform="translate(150, 150)">
+    <!-- 琴身主体 -->
+    <ellipse cx="250" cy="50" rx="220" ry="35" fill="url(#woodGrain)" stroke="#654321" stroke-width="2"/>
+    
+    <!-- 琴头 -->
+    <ellipse cx="50" cy="50" rx="40" ry="30" fill="url(#woodGrain)" stroke="#654321" stroke-width="2"/>
+    
+    <!-- 琴尾 -->
+    <ellipse cx="450" cy="50" rx="30" ry="25" fill="url(#woodGrain)" stroke="#654321" stroke-width="2"/>
+    
+    <!-- 琴弦 (七根弦) -->
+    <g stroke="url(#stringMetal)" stroke-width="1.5" opacity="0.9">
+      <line x1="80" y1="35" x2="420" y2="35"/>
+      <line x1="80" y1="40" x2="420" y2="40"/>
+      <line x1="80" y1="45" x2="420" y2="45"/>
+      <line x1="80" y1="50" x2="420" y2="50"/>
+      <line x1="80" y1="55" x2="420" y2="55"/>
+      <line x1="80" y1="60" x2="420" y2="60"/>
+      <line x1="80" y1="65" x2="420" y2="65"/>
+    </g>
+    
+    <!-- 琴徽 (音位标记) -->
+    <g fill="#8B4513" opacity="0.8">
+      <circle cx="120" cy="50" r="3"/>
+      <circle cx="160" cy="50" r="3"/>
+      <circle cx="200" cy="50" r="3"/>
+      <circle cx="240" cy="50" r="3"/>
+      <circle cx="280" cy="50" r="3"/>
+      <circle cx="320" cy="50" r="3"/>
+      <circle cx="360" cy="50" r="3"/>
+      <circle cx="400" cy="50" r="3"/>
+    </g>
+    
+    <!-- 琴面装饰纹路 -->
+    <g fill="none" stroke="#654321" stroke-width="1" opacity="0.4">
+      <path d="M100 30 Q250 25 400 30"/>
+      <path d="M100 70 Q250 75 400 70"/>
+    </g>
+    
+    <!-- 木材高光效果 -->
+    <ellipse cx="200" cy="35" rx="80" ry="15" fill="url(#woodHighlight)" opacity="0.6"/>
+    
+    <!-- 木材阴影效果 -->
+    <ellipse cx="300" cy="65" rx="100" ry="20" fill="url(#woodShadow)" opacity="0.4"/>
+  </g>
+  
+  <!-- 飘逸的音符 -->
+  <g fill="url(#noteGold)" opacity="0.8">
+    <!-- 音符1 -->
+    <g transform="translate(100, 80)">
+      <circle cx="0" cy="15" r="8"/>
+      <rect x="7" y="-10" width="2" height="25"/>
+      <path d="M9 -10 Q15 -15 20 -8 Q15 -5 9 -8"/>
+    </g>
+    
+    <!-- 音符2 -->
+    <g transform="translate(650, 120)">
+      <circle cx="0" cy="15" r="6"/>
+      <rect x="5" y="-8" width="1.5" height="23"/>
+      <path d="M6.5 -8 Q12 -12 16 -6 Q12 -3 6.5 -6"/>
+    </g>
+    
+    <!-- 音符3 -->
+    <g transform="translate(550, 300)">
+      <circle cx="0" cy="12" r="7"/>
+      <rect x="6" y="-6" width="1.8" height="18"/>
+      <path d="M7.8 -6 Q13 -10 17 -4 Q13 -1 7.8 -4"/>
+    </g>
+    
+    <!-- 音符4 -->
+    <g transform="translate(80, 320)">
+      <circle cx="0" cy="10" r="5"/>
+      <rect x="4" y="-5" width="1.2" height="15"/>
+    </g>
+  </g>
+  
+  <!-- 音波扩散效果 -->
+  <g opacity="0.3">
+    <circle cx="400" cy="200" r="80" fill="none" stroke="url(#noteGold)" stroke-width="2"/>
+    <circle cx="400" cy="200" r="120" fill="none" stroke="url(#noteGold)" stroke-width="1.5"/>
+    <circle cx="400" cy="200" r="160" fill="none" stroke="url(#noteGold)" stroke-width="1"/>
+    <circle cx="400" cy="200" r="200" fill="none" stroke="url(#noteGold)" stroke-width="0.5"/>
+  </g>
+  
+  <!-- 传统印章 -->
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="60" height="60" fill="#8B0000" rx="5"/>
+    <rect x="5" y="5" width="50" height="50" fill="none" stroke="#FFD700" stroke-width="2" rx="3"/>
+    
+    <!-- 印章文字 (古琴) -->
+    <g fill="#FFD700" font-family="serif" font-size="16" text-anchor="middle">
+      <text x="30" y="25">古</text>
+      <text x="30" y="45">琴</text>
+    </g>
+  </g>
+  
+  <!-- 古代乐谱符号 -->
+  <g transform="translate(600, 50)" fill="url(#noteGold)" opacity="0.6">
+    <!-- 工尺谱符号 -->
+    <g font-family="serif" font-size="20" text-anchor="middle">
+      <text x="0" y="0">工</text>
+      <text x="25" y="15">尺</text>
+      <text x="50" y="5">上</text>
+      <text x="75" y="20">四</text>
+      <text x="100" y="10">合</text>
+    </g>
+  </g>
+  
+  <!-- 梅花装饰 (古琴常见题材) -->
+  <g transform="translate(120, 280)" fill="none" stroke="url(#noteGold)" stroke-width="2" opacity="0.7">
+    <!-- 梅花枝干 -->
+    <path d="M0 0 Q20 -10 40 0 Q60 10 80 0"/>
+    
+    <!-- 梅花花朵 -->
+    <g transform="translate(15, -5)">
+      <circle cx="0" cy="0" r="6"/>
+      <circle cx="-4" cy="-3" r="3"/>
+      <circle cx="4" cy="-3" r="3"/>
+      <circle cx="-2" cy="4" r="3"/>
+      <circle cx="2" cy="4" r="3"/>
+    </g>
+    
+    <g transform="translate(45, 5)">
+      <circle cx="0" cy="0" r="5"/>
+      <circle cx="-3" cy="-2" r="2.5"/>
+      <circle cx="3" cy="-2" r="2.5"/>
+      <circle cx="-1.5" cy="3" r="2.5"/>
+      <circle cx="1.5" cy="3" r="2.5"/>
+    </g>
+    
+    <g transform="translate(70, -3)">
+      <circle cx="0" cy="0" r="4"/>
+      <circle cx="-2" cy="-2" r="2"/>
+      <circle cx="2" cy="-2" r="2"/>
+      <circle cx="-1" cy="2" r="2"/>
+      <circle cx="1" cy="2" r="2"/>
+    </g>
+  </g>
+  
+  <!-- 古代文字装饰 -->
+  <g transform="translate(650, 280)" fill="url(#noteGold)" opacity="0.5">
+    <g font-family="serif" font-size="14" text-anchor="middle">
+      <text x="0" y="0">高</text>
+      <text x="0" y="20">山</text>
+      <text x="0" y="40">流</text>
+      <text x="0" y="60">水</text>
+    </g>
+  </g>
+  
+  <!-- 琴台装饰 -->
+  <g transform="translate(50, 350)">
+    <rect x="0" y="0" width="200" height="20" fill="url(#woodGrain)" rx="10"/>
+    <rect x="5" y="5" width="190" height="10" fill="url(#woodHighlight)" opacity="0.3" rx="5"/>
+  </g>
+  
+  <!-- 整体光泽效果 -->
+  <rect width="800" height="400" fill="url(#woodHighlight)" opacity="0.1"/>
+  
+  <!-- 底部阴影 -->
+  <ellipse cx="400" cy="380" rx="300" ry="15" fill="url(#woodShadow)" opacity="0.2"/>
+</svg>

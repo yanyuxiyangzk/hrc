@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:45</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">质押理财</text>
+
+  <!-- 资产总览 -->
+  <g transform="translate(20 120)">
+    <rect width="335" height="100" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <text x="30" y="30" font-family="Arial" font-size="16" fill="#666666">总资产 (SZC)</text>
+    <text x="30" y="60" font-family="Arial" font-size="32" font-weight="bold" fill="#333333">12,580.00</text>
+    <text x="30" y="85" font-family="Arial" font-size="14" fill="#666666">可用: 8,350.00 SZC | 已质押: 4,230.00 SZC</text>
+  </g>
+
+  <!-- 产品选择 -->
+  <g transform="translate(20 240)">
+    <rect width="335" height="320" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <text x="30" y="40" font-family="Arial" font-size="16" fill="#666666">选择质押产品</text>
+
+    <!-- 活期产品 -->
+    <g transform="translate(30 50)">
+      <rect width="275" height="80" rx="12" fill="#F0FFF4"/>
+      <text x="30" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">非遗灵活存</text>
+      <text x="30" y="55" font-family="Arial" font-size="14" fill="#666666">活期 | 随存随取 | 年化3.5%</text>
+      <text x="220" y="30" font-family="Arial" font-size="20" font-weight="bold" fill="#10B981" text-anchor="end">3.5%</text>
+      <rect x="190" y="45" width="85" height="30" rx="15" fill="#10B981"/>
+      <text x="232.5" y="65" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">立即质押</text>
+    </g>
+
+    <!-- 定期产品1 -->
+    <g transform="translate(30 140)">
+      <rect width="275" height="80" rx="12" fill="#F0F5FF"/>
+      <text x="30" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">非遗月享存</text>
+      <text x="30" y="55" font-family="Arial" font-size="14" fill="#666666">30天 | 定期 | 年化4.8%</text>
+      <text x="220" y="30" font-family="Arial" font-size="20" font-weight="bold" fill="#3A86FF" text-anchor="end">4.8%</text>
+      <rect x="190" y="45" width="85" height="30" rx="15" fill="#3A86FF"/>
+      <text x="232.5" y="65" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">立即质押</text>
+    </g>
+
+    <!-- 定期产品2 -->
+    <g transform="translate(30 230)">
+      <rect width="275" height="80" rx="12" fill="#FFF0F0"/>
+      <text x="30" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">非遗季享存</text>
+      <text x="30" y="55" font-family="Arial" font-size="14" fill="#666666">90天 | 定期 | 年化5.5%</text>
+      <text x="220" y="30" font-family="Arial" font-size="20" font-weight="bold" fill="#E63946" text-anchor="end">5.5%</text>
+      <rect x="190" y="45" width="85" height="30" rx="15" fill="#E63946"/>
+      <text x="232.5" y="65" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">立即质押</text>
+    </g>
+  </g>
+
+  <!-- 质押记录 -->
+  <g transform="translate(20 580)">
+    <rect width="335" height="80" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <text x="30" y="40" font-family="Arial" font-size="16" fill="#666666">质押记录</text>
+    <text x="30" y="65" font-family="Arial" font-size="14" fill="#333333">最近质押: 2023-10-15 质押 2,000.00 SZC 至非遗月享存</text>
+    <path d="M305 55L315 55M310 50L310 60" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="732" width="375" height="80" fill="#FFFFFF"/>
+  <g transform="translate(50 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">首页</text>
+  </g>
+  <g transform="translate(130 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <path d="M10 10L20 10M15 5L15 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">交易</text>
+  </g>
+  <g transform="translate(210 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#1890FF"/>
+    <path d="M5 10L25 10M15 0L15 20" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M15 20L25 10M15 20L5 10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle">理财</text>
+  </g>
+  <g transform="translate(290 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <circle cx="15" cy="10" r="5" fill="#FFFFFF"/>
+    <rect x="12" y="20" width="6" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">我的</text>
+  </g>
+</svg>

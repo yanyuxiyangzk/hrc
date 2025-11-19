@@ -1,0 +1,128 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 渐变定义 -->
+    <linearGradient id="silkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f4e6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f0e6d2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e8d5b7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="flowerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff8fab;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffa8cc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#5d8a6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7ba05f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldThread" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ffed4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fff176;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景丝绸质感 -->
+  <rect width="300" height="300" fill="url(#silkGradient)" />
+  
+  <!-- 丝绸纹理 -->
+  <g opacity="0.3">
+    <path d="M0,50 Q75,40 150,50 T300,50" stroke="#d4c5a9" stroke-width="0.5" fill="none" />
+    <path d="M0,100 Q75,90 150,100 T300,100" stroke="#d4c5a9" stroke-width="0.5" fill="none" />
+    <path d="M0,150 Q75,140 150,150 T300,150" stroke="#d4c5a9" stroke-width="0.5" fill="none" />
+    <path d="M0,200 Q75,190 150,200 T300,200" stroke="#d4c5a9" stroke-width="0.5" fill="none" />
+    <path d="M0,250 Q75,240 150,250 T300,250" stroke="#d4c5a9" stroke-width="0.5" fill="none" />
+  </g>
+  
+  <!-- 主要牡丹花 -->
+  <g transform="translate(150,150)">
+    <!-- 花瓣层次 -->
+    <g opacity="0.8">
+      <ellipse cx="0" cy="-25" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(0)" />
+      <ellipse cx="18" cy="-15" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(45)" />
+      <ellipse cx="25" cy="5" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(90)" />
+      <ellipse cx="18" cy="20" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(135)" />
+      <ellipse cx="0" cy="25" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(180)" />
+      <ellipse cx="-18" cy="20" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(225)" />
+      <ellipse cx="-25" cy="5" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(270)" />
+      <ellipse cx="-18" cy="-15" rx="15" ry="8" fill="url(#flowerGradient)" transform="rotate(315)" />
+    </g>
+    
+    <!-- 内层花瓣 -->
+    <g opacity="0.9">
+      <ellipse cx="0" cy="-15" rx="10" ry="6" fill="#ff4081" transform="rotate(22.5)" />
+      <ellipse cx="11" cy="-11" rx="10" ry="6" fill="#ff4081" transform="rotate(67.5)" />
+      <ellipse cx="15" cy="0" rx="10" ry="6" fill="#ff4081" transform="rotate(112.5)" />
+      <ellipse cx="11" cy="11" rx="10" ry="6" fill="#ff4081" transform="rotate(157.5)" />
+      <ellipse cx="0" cy="15" rx="10" ry="6" fill="#ff4081" transform="rotate(202.5)" />
+      <ellipse cx="-11" cy="11" rx="10" ry="6" fill="#ff4081" transform="rotate(247.5)" />
+      <ellipse cx="-15" cy="0" rx="10" ry="6" fill="#ff4081" transform="rotate(292.5)" />
+      <ellipse cx="-11" cy="-11" rx="10" ry="6" fill="#ff4081" transform="rotate(337.5)" />
+    </g>
+    
+    <!-- 花心 -->
+    <circle cx="0" cy="0" r="8" fill="url(#goldThread)" />
+    <circle cx="0" cy="0" r="4" fill="#ffb300" />
+  </g>
+  
+  <!-- 左侧小花 -->
+  <g transform="translate(80,100)">
+    <g opacity="0.7">
+      <ellipse cx="0" cy="-12" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(0)" />
+      <ellipse cx="8" cy="-8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(60)" />
+      <ellipse cx="8" cy="8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(120)" />
+      <ellipse cx="0" cy="12" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(180)" />
+      <ellipse cx="-8" cy="8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(240)" />
+      <ellipse cx="-8" cy="-8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(300)" />
+    </g>
+    <circle cx="0" cy="0" r="4" fill="url(#goldThread)" />
+  </g>
+  
+  <!-- 右侧小花 -->
+  <g transform="translate(220,200)">
+    <g opacity="0.7">
+      <ellipse cx="0" cy="-12" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(0)" />
+      <ellipse cx="8" cy="-8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(60)" />
+      <ellipse cx="8" cy="8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(120)" />
+      <ellipse cx="0" cy="12" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(180)" />
+      <ellipse cx="-8" cy="8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(240)" />
+      <ellipse cx="-8" cy="-8" rx="8" ry="5" fill="url(#flowerGradient)" transform="rotate(300)" />
+    </g>
+    <circle cx="0" cy="0" r="4" fill="url(#goldThread)" />
+  </g>
+  
+  <!-- 叶子 -->
+  <g>
+    <!-- 主叶子 -->
+    <path d="M120,180 Q100,160 90,140 Q95,120 110,130 Q130,140 140,160 Q135,180 120,180" fill="url(#leafGradient)" />
+    <path d="M180,120 Q200,100 220,90 Q240,95 230,110 Q220,130 200,140 Q180,135 180,120" fill="url(#leafGradient)" />
+    
+    <!-- 小叶子 -->
+    <path d="M60,140 Q50,130 45,120 Q48,110 55,115 Q65,120 70,130 Q67,140 60,140" fill="url(#leafGradient)" />
+    <path d="M240,160 Q250,150 255,140 Q258,130 251,135 Q245,140 240,150 Q237,160 240,160" fill="url(#leafGradient)" />
+  </g>
+  
+  <!-- 叶脉细节 -->
+  <g stroke="#3d5a47" stroke-width="0.8" fill="none" opacity="0.6">
+    <path d="M110,130 Q120,150 135,180" />
+    <path d="M115,135 Q125,145 130,155" />
+    <path d="M230,110 Q210,125 180,135" />
+    <path d="M225,115 Q215,125 205,130" />
+  </g>
+  
+  <!-- 金线装饰 -->
+  <g stroke="url(#goldThread)" stroke-width="1" fill="none" opacity="0.8">
+    <path d="M50,50 Q150,40 250,50" />
+    <path d="M50,250 Q150,260 250,250" />
+    <circle cx="150" cy="150" r="60" stroke-width="0.5" opacity="0.4" />
+  </g>
+  
+  <!-- 刺绣针脚效果 -->
+  <g stroke="#c9a96e" stroke-width="0.3" fill="none" opacity="0.5">
+    <path d="M100,80 L102,82 M105,85 L107,87 M110,90 L112,92" />
+    <path d="M180,220 L182,222 M185,225 L187,227 M190,230 L192,232" />
+    <path d="M70,200 L72,202 M75,205 L77,207 M80,210 L82,212" />
+    <path d="M220,80 L222,82 M225,85 L227,87 M230,90 L232,92" />
+  </g>
+</svg>

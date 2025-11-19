@@ -1,0 +1,48 @@
+# HRC非遗通项目编码规范
+
+## 1. 文件命名规范
+- 页面组件：使用 PascalCase，如 `HomeScreen.dart`
+- 工具类：使用 camelCase，如 `api_service.dart`
+- 常量文件：使用 snake_case，如 `app_colors.dart`
+- 引导相关：使用 `onboarding_` 前缀，如 `onboarding_welcome.dart`
+
+## 2. 代码组织规范
+- 每个文件只导出一个主要类/组件
+- 相关功能放在同一目录下
+- 避免文件超过300行
+- 引导组件放在 `screens/onboarding/` 目录
+
+## 3. 状态管理规范
+- 使用 Provider 进行状态管理
+- 每个页面维护自己的状态类
+- 全局状态放在 `providers/` 目录
+- 引导状态使用 `OnboardingProvider` 管理
+
+## 4. API调用规范
+- 统一使用 `api_service.dart` 进行网络请求
+- 错误处理使用统一的错误码规范
+- 响应格式：{code, data, message}
+
+## 5. 路由规范
+- 路由名称使用小写+下划线，如 `/asset_market`
+- 路由参数通过构造函数传递
+- 页面跳转使用命名路由
+- 引导页面使用 `/onboarding_` 前缀
+
+## 6. 样式规范
+- 使用主题色定义在 `app_colors.dart`
+- 字体大小使用预定义的尺寸常量
+- 间距使用统一的尺寸规范
+
+## 7. 用户引导规范
+- 引导页面使用 `OnboardingScaffold` 作为基础组件
+- 引导步骤使用 `PageView` 实现滑动切换
+- 引导状态存储使用 `SharedPreferences`
+- 支持跳过引导和重置引导功能
+- 引导文案支持多语言配置
+
+## 8. 组件开发规范
+- 引导组件必须可复用
+- 支持自定义配置（颜色、文案、图片）
+- 提供默认配置和自定义配置选项
+- 组件间通信使用回调函数

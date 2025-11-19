@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:41</text>
+  <path d="M310 18H325V24H310V18Z" fill="#000000"/>
+  <path d="M332 18H347V24H332V18Z" fill="#000000"/>
+  <path d="M354 18H369V24H354V18Z" fill="#000000"/>
+  <circle cx="340" cy="16" r="6" stroke="#000000" stroke-width="2"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">个人中心</text>
+  <circle cx="347" cy="67" r="20" fill="#E6F7FF"/>
+  <path d="M340 60L347 67L340 74" stroke="#1890FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 用户信息卡片 -->
+  <g transform="translate(20 120)">
+    <rect width="335" height="120" rx="16" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    
+    <!-- 头像 -->
+    <circle cx="70" cy="60" r="30" fill="#E6F7FF"/>
+    <circle cx="70" cy="50" r="12" fill="#1890FF"/>
+    <path d="M55 75Q70 65 85 75" stroke="#1890FF" stroke-width="3" fill="none"/>
+    
+    <!-- 用户信息 -->
+    <text x="120" y="35" font-family="Arial" font-size="18" font-weight="bold" fill="#333333">张师傅</text>
+    <text x="120" y="55" font-family="Arial" font-size="14" fill="#666666">非遗传承人</text>
+    <text x="120" y="75" font-family="Arial" font-size="14" fill="#52C41A">已认证</text>
+    <text x="120" y="95" font-family="Arial" font-size="14" fill="#666666">ID: 123456789</text>
+  </g>
+
+  <!-- 功能菜单 -->
+  <g transform="translate(20 260)">
+    <!-- 账户安全 -->
+    <rect x="0" y="0" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="25" r="12" fill="#E6F7FF"/>
+    <path d="M20 20L30 20L25 30Z" stroke="#1890FF" stroke-width="2" fill="none"/>
+    <text x="50" y="30" font-family="Arial" font-size="14" fill="#333333">账户安全</text>
+    <path d="M305 22L310 25L305 28" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 实名认证 -->
+    <rect x="0" y="60" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="85" r="12" fill="#E6F7FF"/>
+    <path d="M20 85L25 90L30 80" stroke="#1890FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <text x="50" y="90" font-family="Arial" font-size="14" fill="#333333">实名认证</text>
+    <path d="M305 82L310 85L305 88" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 我的收藏 -->
+    <rect x="0" y="120" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="145" r="12" fill="#E6F7FF"/>
+    <path d="M20 145Q25 140 30 145Q25 150 20 145" stroke="#1890FF" stroke-width="2" fill="none"/>
+    <text x="50" y="150" font-family="Arial" font-size="14" fill="#333333">我的收藏</text>
+    <path d="M305 142L310 145L305 148" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 交易记录 -->
+    <rect x="0" y="180" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="205" r="12" fill="#E6F7FF"/>
+    <path d="M20 205L30 205M20 200L30 200M20 210L30 210" stroke="#1890FF" stroke-width="1.5"/>
+    <text x="50" y="210" font-family="Arial" font-size="14" fill="#333333">交易记录</text>
+    <path d="M305 202L310 205L305 208" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 消息通知 -->
+    <rect x="0" y="240" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="265" r="12" fill="#E6F7FF"/>
+    <path d="M20 260L30 260L25 270Z" stroke="#1890FF" stroke-width="2" fill="none"/>
+    <text x="50" y="270" font-family="Arial" font-size="14" fill="#333333">消息通知</text>
+    <path d="M305 262L310 265L305 268" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 帮助中心 -->
+    <rect x="0" y="300" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="325" r="12" fill="#E6F7FF"/>
+    <text x="25" y="330" font-family="Arial" font-size="16" font-weight="bold" fill="#1890FF" text-anchor="middle">?</text>
+    <text x="50" y="330" font-family="Arial" font-size="14" fill="#333333">帮助中心</text>
+    <path d="M305 322L310 325L305 328" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 设置 -->
+    <rect x="0" y="360" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="385" r="12" fill="#E6F7FF"/>
+    <circle cx="25" cy="385" r="8" stroke="#1890FF" stroke-width="2" fill="none"/>
+    <circle cx="25" cy="385" r="3" fill="#1890FF"/>
+    <text x="50" y="390" font-family="Arial" font-size="14" fill="#333333">设置</text>
+    <path d="M305 382L310 385L305 388" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 退出登录按钮 -->
+  <g transform="translate(20 640)">
+    <rect x="0" y="0" width="335" height="50" rx="8" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+    <circle cx="25" cy="25" r="12" fill="#FF4D4F"/>
+    <path d="M20 25L30 25M27 22L30 25L27 28" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="50" y="30" font-family="Arial" font-size="14" fill="#FF4D4F">退出登录</text>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="732" width="375" height="80" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- 导航项目 -->
+  <g transform="translate(46.875 752)">
+    <circle cx="0" cy="10" r="8" fill="#E0E0E0"/>
+    <text x="0" y="30" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">市场</text>
+  </g>
+  
+  <g transform="translate(140.625 752)">
+    <circle cx="0" cy="10" r="8" fill="#E0E0E0"/>
+    <text x="0" y="30" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">钱包</text>
+  </g>
+  
+  <g transform="translate(234.375 752)">
+    <circle cx="0" cy="10" r="8" fill="#E0E0E0"/>
+    <text x="0" y="30" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">收藏</text>
+  </g>
+  
+  <g transform="translate(328.125 752)">
+    <circle cx="0" cy="10" r="8" fill="#1890FF"/>
+    <text x="0" y="30" font-family="Arial" font-size="12" font-weight="bold" fill="#1890FF" text-anchor="middle">我的</text>
+  </g>
+</svg>

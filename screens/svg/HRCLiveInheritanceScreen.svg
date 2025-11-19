@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:48</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">活态传承</text>
+
+  <!-- 筛选栏 -->
+  <rect y="100" width="375" height="40" fill="#FFFFFF"/>
+  <text x="50" y="125" font-family="Arial" font-size="14" font-weight="bold" fill="#1890FF" text-anchor="middle">全部活动</text>
+  <text x="125" y="125" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">技艺展示</text>
+  <text x="200" y="125" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">传承培训</text>
+  <text x="275" y="125" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">学术交流</text>
+  <text x="350" y="125" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">...</text>
+
+  <!-- 精选活动 -->
+  <g transform="translate(20 160)">
+    <rect width="335" height="180" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="15" width="120" height="120" rx="10" fill="#E6F7FF"/>
+    <path d="M55 65 L75 65 M65 55 L65 75" stroke="#1890FF" stroke-width="3" stroke-linecap="round"/>
+    <text x="65" y="150" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle">苏绣技艺展示</text>
+    <text x="200" y="40" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">国家级非遗传承人苏绣作品展</text>
+    <text x="200" y="65" font-family="Arial" font-size="14" fill="#666666">2023年10月15日 - 2023年10月30日</text>
+    <text x="200" y="90" font-family="Arial" font-size="14" fill="#666666">苏州博物馆</text>
+    <text x="190" y="120" font-family="Arial" font-size="14" fill="#666666">资助金额: ¥80,000</text>
+    <rect x="220" y="140" width="100" height="30" rx="15" fill="#1890FF"/>
+    <text x="270" y="160" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">查看详情</text>
+  </g>
+
+  <!-- 活动列表 -->
+  <g transform="translate(20 360)">
+    <rect width="335" height="100" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="15" width="80" height="60" rx="8" fill="#FFF7E0"/>
+    <text x="55" y="50" font-family="Arial" font-size="14" font-weight="bold" fill="#B45309" text-anchor="middle">古琴</text>
+    <text x="130" y="40" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">古琴制作技艺传承培训班</text>
+    <text x="130" y="65" font-family="Arial" font-size="12" fill="#666666">2023年11月5日 - 2023年11月20日</text>
+    <text x="130" y="85" font-family="Arial" font-size="12" fill="#666666">杭州非遗中心</text>
+    <rect x="270" y="55" width="50" height="20" rx="10" fill="#FFF7E0"/>
+    <text x="295" y="70" font-family="Arial" font-size="12" font-weight="bold" fill="#B45309" text-anchor="middle">培训</text>
+  </g>
+
+  <g transform="translate(20 480)">
+    <rect width="335" height="100" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="15" width="80" height="60" rx="8" fill="#F0FFF4"/>
+    <text x="55" y="50" font-family="Arial" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">木雕</text>
+    <text x="130" y="40" font-family="Arial" font-size="14" font-weight="bold" fill="#333333">传统木雕技艺学术研讨会</text>
+    <text x="130" y="65" font-family="Arial" font-size="12" fill="#666666">2023年12月1日 - 2023年12月3日</text>
+    <text x="130" y="85" font-family="Arial" font-size="12" fill="#666666">北京工艺美术学院</text>
+    <rect x="270" y="55" width="50" height="20" rx="10" fill="#F0FFF4"/>
+    <text x="295" y="70" font-family="Arial" font-size="12" font-weight="bold" fill="#059669" text-anchor="middle">研讨</text>
+  </g>
+
+  <!-- 即将开始的活动 -->
+  <g transform="translate(20 600)">
+    <rect width="335" height="120" rx="16" fill="#FFF0F0" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <text x="30" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">即将开始的活动</text>
+    <text x="30" y="60" font-family="Arial" font-size="14" fill="#333333">剪纸艺术进校园活动</text>
+    <text x="30" y="85" font-family="Arial" font-size="12" fill="#666666">2023年11月10日 14:00-16:00</text>
+    <rect x="220" y="75" width="100" height="30" rx="15" fill="#FF4D4F"/>
+    <text x="270" y="95" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">立即报名</text>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="760" width="375" height="52" fill="#FFFFFF"/>
+  <g transform="translate(50 770)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <text x="15" y="32" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">首页</text>
+  </g>
+  <g transform="translate(130 770)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <path d="M10 10L20 10M15 5L15 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="32" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">交易</text>
+  </g>
+  <g transform="translate(210 770)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#1890FF"/>
+    <path d="M5 5L25 25M5 25L25 5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="15" y="32" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle">基金</text>
+  </g>
+  <g transform="translate(290 770)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <circle cx="15" cy="10" r="5" fill="#FFFFFF"/>
+    <rect x="12" y="20" width="6" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="15" y="32" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">我的</text>
+  </g>
+</svg>

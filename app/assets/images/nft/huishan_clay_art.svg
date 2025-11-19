@@ -1,0 +1,40 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="200" height="200" fill="#FFF8E1" rx="12"/>
+  
+  <!-- 泥人主体 -->
+  <ellipse cx="100" cy="140" rx="35" ry="25" fill="#D4A574"/>
+  
+  <!-- 泥人头部 -->
+  <circle cx="100" cy="80" r="25" fill="#E8C4A0"/>
+  
+  <!-- 眼睛 -->
+  <circle cx="92" cy="75" r="3" fill="#2C3E50"/>
+  <circle cx="108" cy="75" r="3" fill="#2C3E50"/>
+  
+  <!-- 嘴巴 -->
+  <path d="M95 85 Q100 90 105 85" stroke="#E74C3C" stroke-width="2" fill="none"/>
+  
+  <!-- 帽子 -->
+  <path d="M75 70 Q100 50 125 70 Q100 65 75 70" fill="#C0392B"/>
+  
+  <!-- 衣服装饰 -->
+  <rect x="85" y="105" width="30" height="35" fill="#3498DB" rx="5"/>
+  <circle cx="100" cy="115" r="3" fill="#F1C40F"/>
+  <circle cx="100" cy="125" r="3" fill="#F1C40F"/>
+  <circle cx="100" cy="135" r="3" fill="#F1C40F"/>
+  
+  <!-- 手臂 -->
+  <ellipse cx="70" cy="120" rx="8" ry="15" fill="#E8C4A0"/>
+  <ellipse cx="130" cy="120" rx="8" ry="15" fill="#E8C4A0"/>
+  
+  <!-- 装饰花纹 -->
+  <path d="M50 50 Q60 40 70 50 Q60 60 50 50" fill="#E67E22" opacity="0.6"/>
+  <path d="M130 50 Q140 40 150 50 Q140 60 130 50" fill="#E67E22" opacity="0.6"/>
+  
+  <!-- 底座 -->
+  <ellipse cx="100" cy="170" rx="40" ry="8" fill="#8B4513" opacity="0.7"/>
+  
+  <!-- 文字标识 -->
+  <text x="100" y="190" text-anchor="middle" font-family="serif" font-size="12" fill="#8B4513">惠山泥人</text>
+</svg>

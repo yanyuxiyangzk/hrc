@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="500" fill="#000000" dominant-baseline="middle">9:41</text>
+  <path d="M310 18H325V24H310V18Z" fill="#000000"/>
+  <path d="M332 18H347V24H332V18Z" fill="#000000"/>
+  <path d="M354 18H369V24H354V18Z" fill="#000000"/>
+  <circle cx="340" cy="16" r="6" stroke="#000000" stroke-width="2"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <text x="187.5" y="78" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle" dominant-baseline="middle">资产数字化</text>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="347" cy="67" r="20" fill="#E6F7FF"/>
+  <path d="M340 60L347 67L340 74" stroke="#1890FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 主要内容区域 -->
+  <g transform="translate(20 120)">
+    <rect width="335" height="580" rx="16" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.1))"/>
+
+    <!-- 基本信息 -->
+    <text x="20" y="40" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="bold" fill="#333333" dominant-baseline="middle">基本信息</text>
+    
+    <!-- 资产名称 -->
+    <text x="20" y="70" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#666666" dominant-baseline="middle">资产名称</text>
+    <rect x="20" y="80" width="295" height="40" rx="8" fill="#F0F2F5"/>
+    <text x="35" y="105" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#999999" dominant-baseline="middle">请输入非遗作品名称</text>
+    
+    <!-- 资产类别 -->
+    <text x="20" y="150" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#666666" dominant-baseline="middle">资产类别</text>
+    <rect x="20" y="160" width="295" height="40" rx="8" fill="#F0F2F5"/>
+    <text x="35" y="185" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#999999" dominant-baseline="middle">选择非遗类别</text>
+    <path d="M290 180L300 180M295 175L295 185" stroke="#999999" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- 作品描述 -->
+    <text x="20" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#666666" dominant-baseline="middle">作品描述</text>
+    <rect x="20" y="240" width="295" height="80" rx="8" fill="#F0F2F5"/>
+    <text x="35" y="265" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#999999" dominant-baseline="middle">详细描述作品的文化背景、制作工艺等</text>
+
+    <!-- 媒体上传 -->
+    <text x="20" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="bold" fill="#333333" dominant-baseline="middle">媒体文件</text>
+    <rect x="20" y="380" width="295" height="100" rx="12" fill="#F0F2F5" stroke="#D9D9D9" stroke-width="2" stroke-dasharray="8,4"/>
+    <circle cx="167.5" cy="410" r="15" fill="#E6F7FF"/>
+    <path d="M162.5 410L172.5 410M167.5 405L167.5 415" stroke="#1890FF" stroke-width="2" stroke-linecap="round"/>
+    <text x="167.5" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#666666" text-anchor="middle" dominant-baseline="middle">点击上传图片或视频</text>
+    <text x="167.5" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" fill="#999999" text-anchor="middle" dominant-baseline="middle">支持 JPG、PNG、MP4 格式</text>
+
+    <!-- 区块链网络选择 -->
+    <text x="20" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="bold" fill="#333333" dominant-baseline="middle">区块链网络</text>
+    
+    <!-- Ethereum选项 -->
+    <rect x="20" y="540" width="135" height="60" rx="8" fill="#FFFFFF" stroke="#1890FF" stroke-width="2"/>
+    <circle cx="40" cy="560" r="6" fill="#1890FF"/>
+    <text x="55" y="565" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">Ethereum</text>
+    <text x="55" y="585" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" fill="#666666" dominant-baseline="middle">主网 · 高安全性</text>
+    
+    <!-- Polygon选项 -->
+    <rect x="175" y="540" width="140" height="60" rx="8" fill="#F0F2F5" stroke="#E0E0E0" stroke-width="1"/>
+    <circle cx="195" cy="560" r="6" fill="#E0E0E0"/>
+    <text x="210" y="565" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="14" fill="#333333" dominant-baseline="middle">Polygon</text>
+    <text x="210" y="585" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" fill="#666666" dominant-baseline="middle">侧链 · 低手续费</text>
+  </g>
+
+  <!-- 提交按钮 -->
+  <rect x="50" y="730" width="275" height="50" rx="25" fill="#1890FF"/>
+  <text x="187.5" y="760" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">提交数字化申请</text>
+</svg>

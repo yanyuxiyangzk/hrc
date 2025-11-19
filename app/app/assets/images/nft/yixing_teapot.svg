@@ -1,0 +1,122 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 渐变定义 -->
+    <radialGradient id="clayBody" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="80%" style="stop-color:#cd853f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#daa520;stop-opacity:1" />
+    </radialGradient>
+    <radialGradient id="clayDark" cx="60%" cy="70%" r="60%">
+      <stop offset="0%" style="stop-color:#654321;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b4513;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="handleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a0522d;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="highlight" cx="30%" cy="20%" r="50%">
+      <stop offset="0%" style="stop-color:#daa520;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#daa520;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="300" height="300" fill="#f5f5dc" />
+  
+  <!-- 阴影 -->
+  <ellipse cx="150" cy="280" rx="80" ry="12" fill="#d2b48c" opacity="0.4" />
+  
+  <!-- 茶壶主体 -->
+  <g>
+    <!-- 壶身 -->
+    <ellipse cx="150" cy="180" rx="70" ry="50" fill="url(#clayBody)" />
+    <ellipse cx="150" cy="175" rx="68" ry="48" fill="url(#clayDark)" opacity="0.3" />
+    
+    <!-- 壶底 -->
+    <ellipse cx="150" cy="220" rx="65" ry="15" fill="url(#clayDark)" />
+    
+    <!-- 壶盖 -->
+    <ellipse cx="150" cy="130" rx="55" ry="12" fill="url(#clayBody)" />
+    <ellipse cx="150" cy="128" rx="53" ry="10" fill="url(#clayDark)" opacity="0.2" />
+    
+    <!-- 壶盖边缘 -->
+    <ellipse cx="150" cy="130" rx="55" ry="12" fill="none" stroke="url(#clayDark)" stroke-width="1" />
+    
+    <!-- 壶钮 -->
+    <ellipse cx="150" cy="120" rx="8" ry="6" fill="url(#clayBody)" />
+    <ellipse cx="150" cy="118" rx="6" ry="4" fill="url(#clayDark)" opacity="0.3" />
+  </g>
+  
+  <!-- 壶嘴 -->
+  <g>
+    <path d="M220,160 Q240,150 250,140 Q255,135 250,130 Q245,125 235,130 Q225,135 215,145 Q210,150 215,155 Q220,160 220,160" 
+          fill="url(#handleGradient)" />
+    <path d="M220,160 Q235,150 245,140 Q250,135 245,132 Q240,130 230,135 Q220,140 215,150" 
+          fill="url(#clayBody)" opacity="0.8" />
+    <!-- 壶嘴开口 -->
+    <ellipse cx="248" cy="132" rx="3" ry="2" fill="url(#clayDark)" />
+  </g>
+  
+  <!-- 壶把手 -->
+  <g>
+    <path d="M80,150 Q60,140 50,160 Q45,180 50,200 Q55,220 70,225 Q80,220 85,200 Q90,180 85,160 Q82,150 80,150" 
+          fill="none" stroke="url(#handleGradient)" stroke-width="12" stroke-linecap="round" />
+    <path d="M80,150 Q65,145 55,160 Q50,180 55,200 Q60,215 70,220 Q80,215 85,200 Q90,180 85,160 Q82,150 80,150" 
+          fill="none" stroke="url(#clayBody)" stroke-width="8" stroke-linecap="round" opacity="0.8" />
+  </g>
+  
+  <!-- 壶身装饰纹理 -->
+  <g opacity="0.6">
+    <!-- 横向纹理 -->
+    <ellipse cx="150" cy="160" rx="60" ry="2" fill="none" stroke="url(#clayDark)" stroke-width="0.5" />
+    <ellipse cx="150" cy="180" rx="65" ry="2" fill="none" stroke="url(#clayDark)" stroke-width="0.5" />
+    <ellipse cx="150" cy="200" rx="60" ry="2" fill="none" stroke="url(#clayDark)" stroke-width="0.5" />
+    
+    <!-- 竖向纹理 -->
+    <path d="M120,140 Q120,180 125,220" fill="none" stroke="url(#clayDark)" stroke-width="0.3" />
+    <path d="M180,140 Q180,180 175,220" fill="none" stroke="url(#clayDark)" stroke-width="0.3" />
+  </g>
+  
+  <!-- 高光效果 -->
+  <g>
+    <ellipse cx="130" cy="160" rx="20" ry="30" fill="url(#highlight)" />
+    <ellipse cx="140" cy="125" rx="15" ry="5" fill="url(#highlight)" />
+  </g>
+  
+  <!-- 紫砂质感细节 -->
+  <g opacity="0.4">
+    <!-- 颗粒质感 -->
+    <circle cx="120" cy="170" r="1" fill="#654321" />
+    <circle cx="180" cy="185" r="1" fill="#654321" />
+    <circle cx="160" cy="200" r="0.8" fill="#654321" />
+    <circle cx="140" cy="190" r="0.8" fill="#654321" />
+    <circle cx="170" cy="165" r="1.2" fill="#654321" />
+    <circle cx="130" cy="195" r="0.6" fill="#654321" />
+    
+    <!-- 自然纹理 -->
+    <path d="M110,175 Q115,180 120,175 Q125,170 130,175" fill="none" stroke="#654321" stroke-width="0.5" />
+    <path d="M170,190 Q175,195 180,190 Q185,185 190,190" fill="none" stroke="#654321" stroke-width="0.5" />
+  </g>
+  
+  <!-- 传统印章 -->
+  <g transform="translate(160,210)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#8b0000" stroke-width="1" />
+    <text x="0" y="2" font-family="serif" font-size="8" text-anchor="middle" fill="#8b0000">宜</text>
+  </g>
+  
+  <!-- 壶身反光 -->
+  <g opacity="0.3">
+    <path d="M100,150 Q120,145 140,150 Q160,155 180,150 Q200,145 220,150" 
+          fill="none" stroke="#daa520" stroke-width="1" />
+    <path d="M90,200 Q110,195 130,200 Q150,205 170,200 Q190,195 210,200" 
+          fill="none" stroke="#daa520" stroke-width="0.8" />
+  </g>
+  
+  <!-- 茶壶底部细节 -->
+  <g>
+    <ellipse cx="150" cy="225" rx="50" ry="8" fill="url(#clayDark)" opacity="0.5" />
+    <ellipse cx="150" cy="223" rx="45" ry="6" fill="url(#clayBody)" opacity="0.3" />
+  </g>
+</svg>

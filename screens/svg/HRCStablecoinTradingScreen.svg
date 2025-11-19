@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="500">9:41</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+
+  <!-- 导航栏 -->
+  <rect width="375" height="56" y="44" fill="#FFFFFF"/>
+  <path d="M24 68 L16 68 L16 76 L24 76 Z" fill="#000000"/>
+  <text x="187.5" y="76" font-family="Inter, sans-serif" font-size="18" fill="#000000" font-weight="600" text-anchor="middle">稳定币交易</text>
+  <rect x="335" y="63" width="24" height="24" rx="12" fill="#E5E7EB"/>
+  <text x="347" y="79" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="600" text-anchor="middle">?</text>
+
+  <!-- 交易对选择 -->
+  <rect x="24" y="116" width="327" height="40" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="38" y="140" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">SZC/USDT</text>
+  <path d="M330 136 L318 128 L318 144 Z" fill="#6B7280"/>
+
+  <!-- 交易类型选择 -->
+  <rect x="24" y="172" width="327" height="40" rx="8" fill="#E5E7EB"/>
+  <rect x="24" y="172" width="109" height="40" rx="8" fill="#165DFF"/>
+  <text x="78.5" y="196" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">市价单</text>
+  <text x="193.5" y="196" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="500" text-anchor="middle">限价单</text>
+  <text x="308.5" y="196" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="500" text-anchor="middle">止盈止损</text>
+
+  <!-- 交易区域 -->
+  <rect x="24" y="228" width="327" height="160" rx="12" fill="#FFFFFF"/>
+
+  <!-- 卖出区域 -->
+  <text x="38" y="252" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">卖出</text>
+  <rect x="38" y="258" width="295" height="48" rx="8" fill="#F3F4F6"/>
+  <text x="210" y="286" font-family="Inter, sans-serif" font-size="20" fill="#000000" font-weight="600" text-anchor="end">100.00</text>
+  <rect x="222" y="268" width="90" height="28" rx="14" fill="#165DFF"/>
+  <text x="267" y="286" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">SZC</text>
+  <circle cx="212" cy="282" r="8" fill="#165DFF"/>
+  <text x="212" y="286" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF" font-weight="600" text-anchor="middle">苏</text>
+
+  <!-- 价格 -->
+  <text x="38" y="316" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">价格 (USDT)</text>
+  <rect x="38" y="322" width="295" height="40" rx="8" fill="#F3F4F6"/>
+  <text x="293" y="346" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="500" text-anchor="end">1.0000</text>
+
+  <!-- 买入区域 -->
+  <text x="38" y="376" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">买入</text>
+  <rect x="38" y="382" width="295" height="48" rx="8" fill="#F3F4F6"/>
+  <text x="210" y="410" font-family="Inter, sans-serif" font-size="20" fill="#000000" font-weight="600" text-anchor="end">100.00</text>
+  <rect x="222" y="392" width="90" height="28" rx="14" fill="#165DFF"/>
+  <text x="267" y="410" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">USDT</text>
+  <circle cx="212" cy="406" r="8" fill="#165DFF"/>
+  <text x="212" y="410" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF" font-weight="600" text-anchor="middle">U</text>
+
+  <!-- 可用余额 -->
+  <text x="38" y="440" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">可用 SZC: 5,000.00</text>
+
+  <!-- 交易按钮 -->
+  <rect x="24" y="496" width="327" height="56" rx="28" fill="#165DFF"/>
+  <text x="187.5" y="528" font-family="Inter, sans-serif" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">卖出 SZC</text>
+
+  <!-- 交易深度图 -->
+  <rect x="24" y="572" width="327" height="120" rx="12" fill="#FFFFFF"/>
+  <text x="38" y="592" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">交易深度</text>
+  <path d="M38 640 L38 660 L32 660 L32 640 Z" fill="#10B981"/>
+  <path d="M335 640 L335 660 L341 660 L341 640 Z" fill="#EF4444"/>
+  <!-- 深度图线条 -->
+  <path d="M38 660 L60 650 L90 630 L120 600 L150 590 L180 580 L210 600 L240 620 L270 630 L300 640 L327 650" stroke="#10B981" stroke-width="2" fill="none"/>
+  <path d="M327 660 L305 650 L275 630 L245 600 L215 590 L185 580 L155 600 L125 620 L95 630 L65 640 L38 650" stroke="#EF4444" stroke-width="2" fill="none"/>
+  <text x="38" y="680" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400">0.9950</text>
+  <text x="187.5" y="680" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="middle">1.0000</text>
+  <text x="327" y="680" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="end">1.0050</text>
+
+  <!-- 最近成交 -->
+  <rect x="24" y="708" width="327" height="76" rx="12" fill="#FFFFFF"/>
+  <text x="38" y="728" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">最近成交</text>
+  <text x="38" y="748" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="400">1.0000</text>
+  <text x="187.5" y="748" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="400" text-anchor="middle">50.00</text>
+  <text x="327" y="748" font-family="Inter, sans-serif" font-size="12" fill="#10B981" font-weight="400" text-anchor="end">50.00 USDT</text>
+  <text x="38" y="768" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="400">0.9998</text>
+  <text x="187.5" y="768" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="400" text-anchor="middle">100.00</text>
+  <text x="327" y="768" font-family="Inter, sans-serif" font-size="12" fill="#EF4444" font-weight="400" text-anchor="end">99.98 USDT</text>
+</svg>

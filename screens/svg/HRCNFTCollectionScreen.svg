@@ -1,0 +1,111 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:41</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">我的收藏</text>
+
+  <!-- 搜索栏 -->
+  <g transform="translate(20 120)">
+    <rect width="335" height="40" rx="20" fill="#F0F2F5"/>
+    <circle cx="30" cy="20" r="10" fill="#C9CDD4"/>
+    <path d="M25 20L35 20M30 15L30 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="55" y="25" font-family="Arial" font-size="14" fill="#9CA3AF" text-anchor="start">搜索收藏藏品</text>
+  </g>
+
+  <!-- 分类筛选 -->
+  <g transform="translate(20 180)">
+    <rect width="335" height="40" rx="8" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <text x="25" y="28" font-family="Arial" font-size="14" fill="#1890FF" text-anchor="middle">全部</text>
+    <text x="90" y="28" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">苏绣</text>
+    <text x="155" y="28" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">陶瓷</text>
+    <text x="220" y="28" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">剪纸</text>
+    <text x="285" y="28" font-family="Arial" font-size="14" fill="#666666" text-anchor="middle">玉雕</text>
+    <path d="M320 20L330 20M325 15L325 25" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 收藏列表 -->
+  <g transform="translate(20 240)">
+    <rect width="335" height="510" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+
+    <!-- 收藏项1 -->
+    <g transform="translate(20 20)">
+      <rect width="120" height="120" rx="10" fill="#E6F7FF"/>
+      <text x="60" y="70" font-family="Arial" font-size="24" font-weight="bold" fill="#1890FF" text-anchor="middle">苏绣</text>
+      <text x="60" y="100" font-family="Arial" font-size="14" fill="#1890FF" text-anchor="middle">《牡丹图》</text>
+      <circle cx="100" cy="20" r="15" fill="#F5222D" opacity="0.8"/>
+      <path d="M93 15L100 22L107 15M100 22L100 30M100 30L93 23L107 23L100 30Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="200" y="40" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">苏绣非遗传承人作品</text>
+      <text x="200" y="70" font-family="Arial" font-size="14" fill="#666666">作者: 张明</text>
+      <text x="200" y="100" font-family="Arial" font-size="14" fill="#666666">当前价格: 15,800 USDT</text>
+      <rect x="170" y="120" width="55" height="30" rx="15" fill="#1890FF"/>
+      <text x="197.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">查看详情</text>
+      <rect x="235" y="120" width="55" height="30" rx="15" fill="#F5F5F5"/>
+      <text x="262.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#F5222D" text-anchor="middle">取消收藏</text>
+    </g>
+
+    <!-- 收藏项2 -->
+    <g transform="translate(20 190)">
+      <rect width="120" height="120" rx="10" fill="#FFF7E0"/>
+      <text x="60" y="70" font-family="Arial" font-size="24" font-weight="bold" fill="#FA8C16" text-anchor="middle">陶瓷</text>
+      <text x="60" y="100" font-family="Arial" font-size="14" fill="#FA8C16" text-anchor="middle">《青花瓷》</text>
+      <circle cx="100" cy="20" r="15" fill="#F5222D" opacity="0.8"/>
+      <path d="M93 15L100 22L107 15M100 22L100 30M100 30L93 23L107 23L100 30Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="200" y="40" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">景德镇陶瓷艺术</text>
+      <text x="200" y="70" font-family="Arial" font-size="14" fill="#666666">作者: 王芳</text>
+      <text x="200" y="100" font-family="Arial" font-size="14" fill="#666666">当前价格: 28,600 USDT</text>
+      <rect x="170" y="120" width="55" height="30" rx="15" fill="#1890FF"/>
+      <text x="197.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">查看详情</text>
+      <rect x="235" y="120" width="55" height="30" rx="15" fill="#F5F5F5"/>
+      <text x="262.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#F5222D" text-anchor="middle">取消收藏</text>
+    </g>
+
+    <!-- 收藏项3 -->
+    <g transform="translate(20 360)">
+      <rect width="120" height="120" rx="10" fill="#FFF0F0"/>
+      <text x="60" y="70" font-family="Arial" font-size="24" font-weight="bold" fill="#F5222D" text-anchor="middle">剪纸</text>
+      <text x="60" y="100" font-family="Arial" font-size="14" fill="#F5222D" text-anchor="middle">《百鸟朝凤》</text>
+      <circle cx="100" cy="20" r="15" fill="#F5222D" opacity="0.8"/>
+      <path d="M93 15L100 22L107 15M100 22L100 30M100 30L93 23L107 23L100 30Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="200" y="40" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">中国传统剪纸艺术</text>
+      <text x="200" y="70" font-family="Arial" font-size="14" fill="#666666">作者: 李红</text>
+      <text x="200" y="100" font-family="Arial" font-size="14" fill="#666666">当前价格: 8,900 USDT</text>
+      <rect x="170" y="120" width="55" height="30" rx="15" fill="#1890FF"/>
+      <text x="197.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">查看详情</text>
+      <rect x="235" y="120" width="55" height="30" rx="15" fill="#F5F5F5"/>
+      <text x="262.5" y="140" font-family="Arial" font-size="12" font-weight="bold" fill="#F5222D" text-anchor="middle">取消收藏</text>
+    </g>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="772" width="375" height="40" fill="#FFFFFF"/>
+  <g transform="translate(50 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">市场</text>
+  </g>
+  <g transform="translate(130 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#1890FF"/>
+    <path d="M10 10L20 10M15 5L15 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle">交易</text>
+  </g>
+  <g transform="translate(210 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <path d="M5 15L25 15M15 5L15 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">资产</text>
+  </g>
+  <g transform="translate(290 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <circle cx="15" cy="10" r="5" fill="#FFFFFF"/>
+    <rect x="12" y="20" width="6" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">我的</text>
+  </g>
+</svg>

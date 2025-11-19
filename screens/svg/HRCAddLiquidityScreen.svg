@@ -1,0 +1,98 @@
+<svg width="375" height="812" viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+  
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Inter, sans-serif" font-size="12" fill="#000000" font-weight="500">9:43</text>
+  <circle cx="329" cy="18" r="4" fill="#34C759"/>
+  <path d="M341 18 L351 18 L346 13 Z" fill="#000000"/>
+  <rect x="358" y="15" width="20" height="6" rx="1" fill="#000000"/>
+  
+  <!-- 导航栏 -->
+  <rect width="375" height="56" y="44" fill="#FFFFFF"/>
+  <path d="M24 68 L16 68 L16 76 L24 76 Z" fill="#000000"/>
+  <text x="187.5" y="76" font-family="Inter, sans-serif" font-size="18" fill="#000000" font-weight="600" text-anchor="middle">添加流动性</text>
+  
+  <!-- 流动性池选择 -->
+  <rect x="24" y="116" width="327" height="80" rx="16" fill="#FFFFFF"/>
+  <text x="38" y="140" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">选择流动性池</text>
+  <rect x="38" y="152" width="295" height="48" rx="12" fill="#165DFF"/>
+  <text x="58" y="179" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500">SZC-WDC 稳定币池</text>
+  <circle cx="58" cy="178" r="8" fill="#FFFFFF"/>
+  <text x="58" y="182" font-family="Inter, sans-serif" font-size="10" fill="#165DFF" font-weight="600" text-anchor="middle">池</text>
+  <text x="200" y="179" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">1:1 锚定 HKDG</text>
+  <path d="M315 178 L325 182 L315 186 Z" fill="#FFFFFF"/>
+  
+  <!-- 存款信息 -->
+  <rect x="24" y="216" width="327" height="336" rx="16" fill="#FFFFFF"/>
+  <text x="38" y="240" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="400">存款信息</text>
+  
+  <!-- SZC存款 -->
+  <text x="38" y="270" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">苏州币 (SZC)</text>
+  <rect x="38" y="276" width="295" height="56" rx="12" fill="#F3F4F6"/>
+  <text x="220" y="306" font-family="Inter, sans-serif" font-size="24" fill="#000000" font-weight="600" text-anchor="end">100.00</text>
+  <rect x="242" y="290" width="70" height="32" rx="16" fill="#165DFF"/>
+  <text x="277" y="310" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">SZC</text>
+  <circle cx="232" cy="308" r="8" fill="#165DFF"/>
+  <text x="232" y="312" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF" font-weight="600" text-anchor="middle">苏</text>
+  <text x="38" y="340" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">可用余额: 5,000.00 SZC</text>
+  <rect x="238" y="336" width="95" height="24" rx="12" fill="#E5E7EB"/>
+  <text x="285.5" y="352" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="500" text-anchor="middle">全部</text>
+  
+  <!-- WDC存款 -->
+  <text x="38" y="370" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">木雕币 (WDC)</text>
+  <rect x="38" y="376" width="295" height="56" rx="12" fill="#F3F4F6"/>
+  <text x="220" y="406" font-family="Inter, sans-serif" font-size="24" fill="#000000" font-weight="600" text-anchor="end">100.00</text>
+  <rect x="242" y="390" width="70" height="32" rx="16" fill="#165DFF"/>
+  <text x="277" y="410" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="500" text-anchor="middle">WDC</text>
+  <circle cx="232" cy="408" r="8" fill="#165DFF"/>
+  <text x="232" y="412" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF" font-weight="600" text-anchor="middle">木</text>
+  <text x="38" y="440" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">可用余额: 3,500.00 WDC</text>
+  <rect x="238" y="436" width="95" height="24" rx="12" fill="#E5E7EB"/>
+  <text x="285.5" y="452" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="500" text-anchor="middle">全部</text>
+  
+  <!-- 比例提示 -->
+  <rect x="38" y="476" width="295" height="32" rx="16" fill="#ECFDF5"/>
+  <circle cx="54" cy="492" r="6" fill="#10B981"/>
+  <text x="66" y="496" font-family="Inter, sans-serif" font-size="12" fill="#059669" font-weight="500">提示: 稳定币池要求1:1存入两种币，当前比例已自动调整</text>
+  
+  <!-- 预计收益 -->
+  <text x="38" y="526" font-family="Inter, sans-serif" font-size="14" fill="#000000" font-weight="500">预计收益</text>
+  <rect x="38" y="532" width="295" height="56" rx="12" fill="#F3F4F6"/>
+  <text x="58" y="552" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">当前年化收益率</text>
+  <text x="58" y="572" font-family="Inter, sans-serif" font-size="12" fill="#6B7280" font-weight="400">预计每日收益</text>
+  <text x="250" y="552" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600" text-anchor="end">4.8%</text>
+  <text x="250" y="572" font-family="Inter, sans-serif" font-size="16" fill="#000000" font-weight="600" text-anchor="end">¥0.13</text>
+  
+  <!-- 确认按钮 -->
+  <rect x="24" y="600" width="327" height="56" rx="28" fill="#165DFF"/>
+  <text x="187.5" y="632" font-family="Inter, sans-serif" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">确认添加</text>
+  
+  <!-- 风险提示 -->
+  <rect x="24" y="676" width="327" height="40" rx="16" fill="#FEF3C7"/>
+  <circle cx="40" cy="696" r="6" fill="#F59E0B"/>
+  <text x="52" y="700" font-family="Inter, sans-serif" font-size="12" fill="#92400E" font-weight="400">风险提示: 流动性挖矿存在市场风险，请注意投资安全</text>
+  
+  <!-- 底部导航栏 -->
+  <rect x="0" y="736" width="375" height="76" fill="#FFFFFF"/>
+  <rect x="25" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="37.5" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="middle">市</text>
+  <text x="37.5" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="middle">市场</text>
+  
+  <rect x="109.375" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="121.875" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="middle">交</text>
+  <text x="121.875" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="middle">交易</text>
+  
+  <rect x="193.75" y="742" width="25" height="25" rx="12.5" fill="#165DFF"/>
+  <text x="206.25" y="760" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle">兑</text>
+  <text x="206.25" y="786" font-family="Inter, sans-serif" font-size="10" fill="#165DFF" font-weight="400" text-anchor="middle">兑换</text>
+  
+  <rect x="278.125" y="742" width="25" height="25" rx="12.5" fill="#165DFF"/>
+  <text x="290.625" y="760" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="600" text-anchor="middle">池</text>
+  <text x="290.625" y="786" font-family="Inter, sans-serif" font-size="10" fill="#165DFF" font-weight="400" text-anchor="middle">流动性</text>
+  
+  <rect x="362.5" y="742" width="25" height="25" rx="12.5" fill="#E5E7EB"/>
+  <text x="375" y="760" font-family="Inter, sans-serif" font-size="14" fill="#6B7280" font-weight="600" text-anchor="end" x="375-12.5">我</text>
+  <text x="375" y="786" font-family="Inter, sans-serif" font-size="10" fill="#6B7280" font-weight="400" text-anchor="end" x="375-12.5">我的</text>
+</svg>

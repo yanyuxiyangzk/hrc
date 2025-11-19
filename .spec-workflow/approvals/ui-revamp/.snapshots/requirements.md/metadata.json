@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/ui-revamp/requirements.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-09T02:02:25.425Z",
+      "trigger": "initial",
+      "approvalId": "approval_1759975345380_zlrq7u43i",
+      "approvalTitle": "UI改造需求文档审批（ui-revamp）"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2025-10-09T02:19:08.298Z",
+      "trigger": "approved",
+      "approvalId": "approval_1759975345380_zlrq7u43i",
+      "approvalTitle": "UI改造需求文档审批（ui-revamp）"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 书法艺术背景渐变 -->
+  <defs>
+    <linearGradient id="paperBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FDF6E3;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FAF0E6;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0E68C;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 墨汁渐变 -->
+    <linearGradient id="inkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F4F4F;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#1C1C1C;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2F2F2F;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 金色装饰渐变 -->
+    <linearGradient id="goldDecor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 宣纸纹理渐变 -->
+    <linearGradient id="paperTexture" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F8F8FF;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#F0F0F0;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- 墨汁晕染效果 -->
+    <radialGradient id="inkBlur" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0.8" />
+      <stop offset="30%" style="stop-color:#2F2F2F;stop-opacity:0.6" />
+      <stop offset="70%" style="stop-color:#4F4F4F;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#6F6F6F;stop-opacity:0.1" />
+    </radialGradient>
+    
+    <!-- 纸张高光效果 -->
+    <radialGradient id="paperHighlight" cx="30%" cy="25%" r="60%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- 纸张阴影效果 -->
+    <radialGradient id="paperShadow" cx="70%" cy="75%" r="50%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0" />
+      <stop offset="70%" style="stop-color:#000000;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.2" />
+    </radialGradient>
+    
+    <!-- 毛笔笔触效果 -->
+    <filter id="brushStroke">
+      <feTurbulence baseFrequency="0.8" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+    
+    <!-- 宣纸纹理图案 -->
+    <pattern id="paperPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#FFFEF7"/>
+      <circle cx="8" cy="8" r="0.5" fill="#F5F5F5" opacity="0.4"/>
+      <circle cx="20" cy="15" r="0.3" fill="#F0F0F0" opacity="0.5"/>
+      <circle cx="32" cy="22" r="0.4" fill="#F8F8F8" opacity="0.3"/>
+      <circle cx="15" cy="30" r="0.2" fill="#F5F5F5" opacity="0.6"/>
+      <circle cx="25" cy="35" r="0.3" fill="#F0F0F0" opacity="0.4"/>
+      <path d="M0 10 Q20 8 40 10 M0 25 Q20 23 40 25" stroke="#F0F0F0" stroke-width="0.2" fill="none" opacity="0.3"/>
+    </pattern>
+    
+    <!-- 墨汁飞溅效果 -->
+    <filter id="inkSplash">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1"/>
+      <feOffset dx="1" dy="1" result="offset"/>
+      <feFlood flood-color="#000000" flood-opacity="0.3"/>
+      <feComposite in2="offset" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="400" fill="url(#paperBg)"/>
+  
+  <!-- 宣纸纹理效果 -->
+  <rect width="800" height="400" fill="url(#paperPattern)" opacity="0.5"/>
+  
+  <!-- 宣纸纹理线条 -->
+  <g opacity="0.3">
+    <line x1="0" y1="60" x2="800" y2="65" stroke="url(#paperTexture)" stroke-width="1"/>
+    <line x1="0" y1="140" x2="800" y2="145" stroke="url(#paperTexture)" stroke-width="0.8"/>
+    <line x1="0" y1="220" x2="800" y2="215" stroke="url(#paperTexture)" stroke-width="1.2"/>
+    <line x1="0" y1="300" x2="800" y2="305" stroke="url(#paperTexture)" stroke-width="0.9"/>
+    <line x1="0" y1="370" x2="800" y2="365" stroke="url(#paperTexture)" stroke-width="1.1"/>
+  </g>
+  
+  <!-- 主要书法字 "书" -->
+  <g transform="translate(200, 200)">
+    <!-- 书字上部 -->
+    <g fill="url(#inkGradient)" filter="url(#brushStroke)">
+      <!-- 横画 -->
+      <path d="M-60 -80 Q-40 -85 -20 -80 Q0 -75 20 -80 Q40 -85 60 -80 Q50 -75 30 -78 Q10 -82 -10 -78 Q-30 -75 -50 -78 Q-60 -80 -60 -80" stroke-width="8"/>
+      
+      <!-- 竖画 -->
+      <path d="M-40 -70 Q-38 -50 -40 -30 Q-42 -10 -40 10 Q-38 30 -40 50 Q-42 70 -40 80" stroke="url(#inkGradient)" stroke-width="6" fill="none"/>
+      
+      <!-- 横折 -->
+      <path d="M-35 -30 Q-15 -35 5 -30 Q25 -25 35 -30 Q30 -25 10 -28 Q-10 -32 -30 -28 Q-35 -30 -35 -30"/>
+      
+      <!-- 点画 -->
+      <ellipse cx="-20" cy="-50" rx="8" ry="12" transform="rotate(15 -20 -50)"/>
+      <ellipse cx="10" cy="-55" rx="6" ry="10" transform="rotate(-10 10 -55)"/>
+    </g>
+    
+    <!-- 书字下部 -->
+    <g fill="url(#inkGradient)" filter="url(#brushStroke)">
+      <!-- 横画 -->
+      <path d="M-50 20 Q-30 15 -10 20 Q10 25 30 20 Q50 15 60 20 Q45 25 25 22 Q5 18 -15 22 Q-35 25 -50 20"/>
+      
+      <!-- 竖画 -->
+      <path d="M0 10 Q2 30 0 50 Q-2 70 0 85" stroke="url(#inkGradient)" stroke-width="8" fill="none"/>
+      
+      <!-- 撇画 -->
+      <path d="M-10 40 Q-25 55 -40 70 Q-35 65 -20 50 Q-15 45 -10 40"/>
+      
+      <!-- 捺画 -->
+      <path d="M10 40 Q25 55 40 70 Q35 65 20 50 Q15 45 10 40"/>
+    </g>
+    
+    <!-- 墨汁晕染效果 -->
+    <g opacity="0.3">
+      <ellipse cx="-20" cy="-40" rx="15" ry="25" fill="url(#inkBlur)"/>
+      <ellipse cx="10" cy="-30" rx="12" ry="20" fill="url(#inkBlur)"/>
+      <ellipse cx="0" cy="30" rx="20" ry="30" fill="url(#inkBlur)"/>
+    </g>
+  </g>
+  
+  <!-- 书法字 "法" -->
+  <g transform="translate(500, 200)">
+    <!-- 法字左部 (三点水) -->
+    <g fill="url(#inkGradient)" filter="url(#brushStroke)">
+      <!-- 第一点 -->
+      <ellipse cx="-60" cy="-60" rx="6" ry="12" transform="rotate(20 -60 -60)"/>
+      
+      <!-- 第二点 -->
+      <ellipse cx="-55" cy="-30" rx="8" ry="15" transform="rotate(15 -55 -30)"/>
+      
+      <!-- 第三点 -->
+      <ellipse cx="-50" cy="0" rx="10" ry="18" transform="rotate(10 -50 0)"/>
+    </g>
+    
+    <!-- 法字右部 -->
+    <g fill="url(#inkGradient)" filter="url(#brushStroke)">
+      <!-- 横画 -->
+      <path d="M-30 -70 Q-10 -75 10 -70 Q30 -65 40 -70 Q35 -65 15 -68 Q-5 -72 -25 -68 Q-30 -70 -30 -70"/>
+      
+      <!-- 竖画 -->
+      <path d="M0 -60 Q2 -40 0 -20 Q-2 0 0 20 Q2 40 0 60" stroke="url(#inkGradient)" stroke-width="6" fill="none"/>
+      
+      <!-- 横折钩 -->
+      <path d="M-25 -20 Q-5 -25 15 -20 Q25 -15 30 -20 Q25 -15 15 -18 Q5 -22 -5 -18 Q-15 -15 -25 -20"/>
+      <path d="M25 -15 Q27 5 25 25 Q23 35 30 40 Q25 35 20 25 Q22 5 25 -15"/>
+      
+      <!-- 横画 -->
+      <path d="M-20 20 Q0 15 20 20 Q25 25 20 22 Q0 18 -20 22 Q-25 25 -20 20"/>
+      
+      <!-- 点画 -->
+      <ellipse cx="-10" cy="-40" rx="5" ry="8" transform="rotate(10 -10 -40)"/>
+      <ellipse cx="15" cy="-35" rx="4" ry="7" transform="rotate(-5 15 -35)"/>
+    </g>
+    
+    <!-- 墨汁晕染效果 -->
+    <g opacity="0.3">
+      <ellipse cx="-55" cy="-30" rx="12" ry="20" fill="url(#inkBlur)"/>
+      <ellipse cx="0" cy="-20" rx="18" ry="25" fill="url(#inkBlur)"/>
+      <ellipse cx="20" cy="10" rx="15" ry="20" fill="url(#inkBlur)"/>
+    </g>
+  </g>
+  
+  <!-- 装饰性印章 -->
+  <g transform="translate(80, 80)">
+    <rect x="0" y="0" width="80" height="80" fill="#8B0000" rx="8"/>
+    <rect x="6" y="6" width="68" height="68" fill="none" stroke="#FFD700" stroke-width="3" rx="5"/>
+    
+    <!-- 印章文字 -->
+    <g fill="#FFD700" font-family="serif" font-size="18" text-anchor="middle">
+      <text x="40" y="30">翰</text>
+      <text x="40" y="55">墨</text>
+    </g>
+    
+    <!-- 印章边框装饰 -->
+    <g fill="none" stroke="#FFD700" stroke-width="1" opacity="0.7">
+      <circle cx="20" cy="20" r="3"/>
+      <circle cx="60" cy="20" r="3"/>
+      <circle cx="20" cy="60" r="3"/>
+      <circle cx="60" cy="60" r="3"/>
+    </g>
+  </g>
+  
+  <!-- 毛笔装饰 -->
+  <g transform="translate(650, 100)" opacity="0.8">
+    <!-- 笔杆 -->
+    <rect x="0" y="0" width="8" height="120" fill="#8B4513" rx="4"/>
+    <rect x="1" y="1" width="6" height="118" fill="#A0522D" rx="3"/>
+    
+    <!-- 笔头金属部分 -->
+    <rect x="-2" y="115" width="12" height="15" fill="url(#goldDecor)" rx="2"/>
+    
+    <!-- 笔毛 -->
+    <g fill="url(#inkGradient)">
+      <ellipse cx="4" cy="135" rx="6" ry="15"/>
+      <ellipse cx="4" cy="140" rx="4" ry="10" fill="#2F2F2F"/>
+      <ellipse cx="4" cy="145" rx="2" ry="5" fill="#000000"/>
+    </g>
+    
+    <!-- 笔杆装饰 -->
+    <g fill="url(#goldDecor)" opacity="0.6">
+      <rect x="0" y="20" width="8" height="2"/>
+      <rect x="0" y="40" width="8" height="2"/>
+      <rect x="0" y="60" width="8" height="2"/>
+      <rect x="0" y="80" width="8" height="2"/>
+    </g>
+    
+    <!-- 笔杆文字 -->
+    <g fill="#FFD700" font-family="serif" font-size="8" text-anchor="middle">
+      <text x="4" y="15" transform="rotate(-90 4 15)">湖笔</text>
+    </g>
+  </g>
+  
+  <!-- 墨汁滴落效果 -->
+  <g opacity="0.6" filter="url(#inkSplash)">
+    <circle cx="180" cy="320" r="3" fill="url(#inkGradient)"/>
+    <ellipse cx="185" cy="330" rx="2" ry="4" fill="url(#inkGradient)"/>
+    <circle cx="520" cy="310" r="2" fill="url(#inkGradient)"/>
+    <ellipse cx="525" cy="318" rx="1.5" ry="3" fill="url(#inkGradient)"/>
+    
+    <!-- 墨汁飞溅 -->
+    <circle cx="160" cy="280" r="1" fill="url(#inkGradient)"/>
+    <circle cx="170" cy="285" r="0.8" fill="url(#inkGradient)"/>
+    <circle cx="540" cy="270" r="1.2" fill="url(#inkGradient)"/>
+    <circle cx="550" cy="275" r="0.6" fill="url(#inkGradient)"/>
+  </g>
+  
+  <!-- 装饰性书法线条 -->
+  <g fill="none" stroke="url(#inkGradient)" stroke-width="2" filter="url(#brushStroke)" opacity="0.4">
+    <path d="M50 150 Q150 120 250 150 Q350 180 450 150"/>
+    <path d="M350 250 Q450 220 550 250 Q650 280 750 250"/>
+    
+    <!-- 装饰性点画 -->
+    <g fill="url(#inkGradient)">
+      <ellipse cx="100" cy="135" rx="3" ry="6" transform="rotate(30 100 135)"/>
+      <ellipse cx="300" cy="165" rx="2" ry="5" transform="rotate(-20 300 165)"/>
+      <ellipse cx="400" cy="235" rx="3" ry="7" transform="rotate(45 400 235)"/>
+      <ellipse cx="600" cy="265" rx="2" ry="4" transform="rotate(-30 600 265)"/>
+    </g>
+  </g>
+  
+  <!-- 传统文房四宝装饰 -->
+  <g transform="translate(100, 320)" opacity="0.7">
+    <!-- 砚台 -->
+    <ellipse cx="0" cy="0" rx="25" ry="15" fill="#2F4F4F"/>
+    <ellipse cx="0" cy="-2" rx="20" ry="12" fill="#4F4F4F"/>
+    <ellipse cx="0" cy="-4" rx="15" ry="8" fill="#000000" opacity="0.3"/>
+    
+    <!-- 墨块 -->
+    <rect x="40" y="-8" width="15" height="15" fill="#1C1C1C" rx="2"/>
+    <rect x="42" y="-6" width="11" height="11" fill="#000000" rx="1"/>
+    
+    <!-- 纸张 -->
+    <rect x="70" y="-10" width="20" height="20" fill="url(#paperTexture)" rx="1"/>
+    <rect x="72" y="-8" width="16" height="16" fill="url(#paperPattern)" opacity="0.8"/>
+  </g>
+  
+  <!-- 古诗词装饰 -->
+  <g transform="translate(600, 320)" fill="url(#inkGradient)" opacity="0.6">
+    <g font-family="serif" font-size="12" text-anchor="middle">
+      <text x="0" y="0">笔走龙蛇</text>
+      <text x="0" y="20">墨香四溢</text>
+      <text x="0" y="40">书韵悠长</text>
+    </g>
+  </g>
+  
+  <!-- 竹简装饰 -->
+  <g transform="translate(50, 200)" opacity="0.5">
+    <g fill="#DEB887">
+      <rect x="0" y="-80" width="6" height="160" rx="3"/>
+      <rect x="8" y="-80" width="6" height="160" rx="3"/>
+      <rect x="16" y="-80" width="6" height="160" rx="3"/>
+      <rect x="24" y="-80" width="6" height="160" rx="3"/>
+    </g>
+    
+    <!-- 竹简绳索 -->
+    <g fill="none" stroke="#8B4513" stroke-width="1">
+      <line x1="0" y1="-60" x2="30" y2="-60"/>
+      <line x1="0" y1="0" x2="30" y2="0"/>
+      <line x1="0" y1="60" x2="30" y2="60"/>
+    </g>
+    
+    <!-- 竹简文字 -->
+    <g fill="url(#inkGradient)" font-family="serif" font-size="8" text-anchor="middle">
+      <text x="15" y="-40" transform="rotate(-90 15 -40)">古</text>
+      <text x="15" y="-20" transform="rotate(-90 15 -20)">韵</text>
+      <text x="15" y="20" transform="rotate(-90 15 20)">书</text>
+      <text x="15" y="40" transform="rotate(-90 15 40)">香</text>
+    </g>
+  </g>
+  
+  <!-- 水墨渲染背景 -->
+  <g opacity="0.1">
+    <ellipse cx="200" cy="100" rx="100" ry="50" fill="url(#inkBlur)" transform="rotate(-10 200 100)"/>
+    <ellipse cx="500" cy="120" rx="80" ry="40" fill="url(#inkBlur)" transform="rotate(15 500 120)"/>
+    <ellipse cx="350" cy="300" rx="120" ry="60" fill="url(#inkBlur)" transform="rotate(-5 350 300)"/>
+  </g>
+  
+  <!-- 纸张折痕效果 -->
+  <g opacity="0.2">
+    <line x1="150" y1="0" x2="160" y2="400" stroke="url(#paperTexture)" stroke-width="1"/>
+    <line x1="350" y1="0" x2="340" y2="400" stroke="url(#paperTexture)" stroke-width="1.5"/>
+    <line x1="550" y1="0" x2="560" y2="400" stroke="url(#paperTexture)" stroke-width="1"/>
+  </g>
+  
+  <!-- 整体纸张高光效果 -->
+  <rect width="800" height="400" fill="url(#paperHighlight)" opacity="0.3"/>
+  
+  <!-- 底部阴影 -->
+  <ellipse cx="400" cy="380" rx="300" ry="15" fill="url(#paperShadow)" opacity="0.4"/>
+</svg>

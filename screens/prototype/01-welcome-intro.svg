@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#1a1a1a" dominant-baseline="middle">9:41</text>
+  <g transform="translate(310, 16)">
+    <rect width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="22" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="44" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <circle cx="30" cy="0" r="6" stroke="#000000" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Logo和品牌标识 -->
+  <g transform="translate(125 100)">
+    <rect width="125" height="125" rx="20" fill="#E6F7FF"/>
+    <path d="M62.5 30L85 62.5L62.5 95L40 62.5L62.5 30Z" fill="#1890FF"/>
+    <text x="62.5" y="115" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#1890FF" text-anchor="middle" dominant-baseline="middle">HRC</text>
+  </g>
+  
+  <!-- 主标题和副标题 -->
+  <text x="187.5" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="700" fill="#1a1a1a" text-anchor="middle" dominant-baseline="middle">非遗通</text>
+  <text x="187.5" y="285" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="500" fill="#4a4a4a" text-anchor="middle" dominant-baseline="middle">Heritage Resource Chain</text>
+  <text x="187.5" y="310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#6a6a6a" text-anchor="middle" dominant-baseline="middle">全球首个非遗生态激活平台</text>
+
+  <!-- 核心价值展示 -->
+  <g transform="translate(30 350)">
+    <rect width="315" height="260" rx="16" fill="#FFFFFF" filter="drop-shadow(0px 4px 20px rgba(0, 0, 0, 0.08))"/>
+    
+    <!-- 价值连接器 -->
+    <g transform="translate(30 25)">
+      <circle cx="20" cy="20" r="20" fill="#E6F7FF"/>
+      <path d="M12 20H28M20 12V28" stroke="#1890FF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="50" y="18" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" dominant-baseline="middle">价值连接器</text>
+      <text x="50" y="35" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a6a6a" dominant-baseline="middle">用定制化稳定币标准化非遗价值</text>
+    </g>
+
+    <!-- 资源整合者 -->
+    <g transform="translate(30 85)">
+      <circle cx="20" cy="20" r="20" fill="#FFF7E6"/>
+      <path d="M20 12L26 28L14 28L20 12Z" fill="#FAAD14"/>
+      <text x="50" y="18" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" dominant-baseline="middle">资源整合者</text>
+      <text x="50" y="35" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a6a6a" dominant-baseline="middle">整合非遗技艺与数字化技术</text>
+    </g>
+
+    <!-- 生态激活者 -->
+    <g transform="translate(30 145)">
+      <circle cx="20" cy="20" r="20" fill="#F0FFF4"/>
+      <path d="M14 20L18 24L26 16" stroke="#52C41A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="50" y="18" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" dominant-baseline="middle">生态激活者</text>
+      <text x="50" y="35" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a6a6a" dominant-baseline="middle">构建非遗生态闭环，促进活态传承</text>
+    </g>
+
+    <!-- 创新亮点 -->
+    <g transform="translate(30 205)">
+      <circle cx="20" cy="20" r="20" fill="#FFF0F6"/>
+      <path d="M20 12L24 18L20 24L16 18L20 12Z" fill="#EB2F96"/>
+      <text x="50" y="18" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" dominant-baseline="middle">创新驱动者</text>
+      <text x="50" y="35" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#6a6a6a" dominant-baseline="middle">区块链+AI赋能非遗数字化转型</text>
+    </g>
+  </g>
+
+  <!-- 操作按钮 -->
+  <g transform="translate(50 650)">
+    <rect width="275" height="48" rx="24" fill="#1890FF"/>
+    <text x="137.5" y="30" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">立即开始体验</text>
+  </g>
+
+  <g transform="translate(50 715)">
+    <rect width="275" height="48" rx="24" fill="#FFFFFF" stroke="#1890FF" stroke-width="1.5"/>
+    <text x="137.5" y="30" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="500" fill="#1890FF" text-anchor="middle" dominant-baseline="middle">了解平台详情</text>
+  </g>
+
+  <!-- 底部指示器 -->
+  <g transform="translate(187.5 780)">
+    <circle cx="-12" cy="0" r="4" fill="#1890FF"/>
+    <circle cx="0" cy="0" r="3" fill="#D9D9D9"/>
+    <circle cx="12" cy="0" r="3" fill="#D9D9D9"/>
+  </g>
+</svg>

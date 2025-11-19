@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/ui-royal-gold-theme/requirements.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-03T06:46:23.904Z",
+      "trigger": "initial",
+      "approvalId": "approval_1759473983850_ugi6fn99y",
+      "approvalTitle": "UI Royal Gold Theme Requirements Document"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2025-10-03T06:50:52.568Z",
+      "trigger": "approved",
+      "approvalId": "approval_1759473983850_ugi6fn99y",
+      "approvalTitle": "UI Royal Gold Theme Requirements Document"
+    }
+  ]
+}

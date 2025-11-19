@@ -1,0 +1,122 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 剪纸艺术背景渐变 -->
+  <defs>
+    <linearGradient id="paperBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FFFAF0;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FAEBD7;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 红色剪纸渐变 -->
+    <linearGradient id="redPaper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DC143C;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#B22222;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 金色装饰渐变 -->
+    <linearGradient id="goldDecor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="400" fill="url(#paperBg)"/>
+  
+  <!-- 主要凤凰剪纸图案 -->
+  <g transform="translate(400, 200)">
+    <!-- 凤凰身体 -->
+    <ellipse cx="0" cy="0" rx="80" ry="40" fill="url(#redPaper)"/>
+    
+    <!-- 凤凰头部 -->
+    <ellipse cx="-60" cy="-20" rx="25" ry="20" fill="url(#redPaper)"/>
+    
+    <!-- 凤凰喙 -->
+    <path d="M-80 -25 L-95 -20 L-85 -15 Z" fill="url(#goldDecor)"/>
+    
+    <!-- 凤凰眼睛 -->
+    <circle cx="-70" cy="-25" r="3" fill="url(#goldDecor)"/>
+    <circle cx="-70" cy="-25" r="1.5" fill="#000000"/>
+    
+    <!-- 凤凰冠羽 -->
+    <g fill="url(#redPaper)">
+      <path d="M-75 -35 Q-80 -50 -70 -45 Q-65 -55 -55 -40 Q-50 -50 -40 -35"/>
+      <path d="M-70 -40 Q-75 -48 -65 -45"/>
+      <path d="M-60 -42 Q-65 -50 -55 -47"/>
+    </g>
+    
+    <!-- 凤凰翅膀 -->
+    <g fill="url(#redPaper)">
+      <!-- 左翅膀 -->
+      <path d="M-40 -10 Q-20 -30 0 -20 Q20 -35 40 -15 Q30 -5 10 -10 Q-10 0 -30 -5 Z"/>
+      
+      <!-- 右翅膀 -->
+      <path d="M-40 10 Q-20 30 0 20 Q20 35 40 15 Q30 5 10 10 Q-10 0 -30 5 Z"/>
+    </g>
+    
+    <!-- 翅膀装饰纹样 -->
+    <g fill="url(#goldDecor)" opacity="0.8">
+      <!-- 左翅膀纹样 -->
+      <circle cx="-15" cy="-15" r="3"/>
+      <circle cx="5" cy="-20" r="2.5"/>
+      <circle cx="25" cy="-18" r="2"/>
+      
+      <!-- 右翅膀纹样 -->
+      <circle cx="-15" cy="15" r="3"/>
+      <circle cx="5" cy="20" r="2.5"/>
+      <circle cx="25" cy="18" r="2"/>
+    </g>
+    
+    <!-- 凤凰尾羽 -->
+    <g fill="url(#redPaper)">
+      <path d="M60 -10 Q80 -20 100 -5 Q120 -15 140 0 Q130 10 110 5 Q90 15 70 0 Z"/>
+      <path d="M70 0 Q90 -10 110 5 Q130 -5 150 10 Q140 20 120 15 Q100 25 80 10 Z"/>
+      <path d="M80 10 Q100 0 120 15 Q140 5 160 20 Q150 30 130 25 Q110 35 90 20 Z"/>
+    </g>
+    
+    <!-- 尾羽装饰 -->
+    <g fill="url(#goldDecor)" opacity="0.7">
+      <circle cx="90" cy="-5" r="2"/>
+      <circle cx="110" cy="5" r="2.5"/>
+      <circle cx="130" cy="0" r="2"/>
+      <circle cx="100" cy="15" r="2"/>
+      <circle cx="120" cy="20" r="2.5"/>
+      <circle cx="140" cy="15" r="2"/>
+    </g>
+  </g>
+  
+  <!-- 装饰性剪纸花朵 -->
+  <g transform="translate(150, 100)" fill="url(#redPaper)" opacity="0.8">
+    <circle cx="0" cy="0" r="15"/>
+    <circle cx="-10" cy="-10" r="8"/>
+    <circle cx="10" cy="-10" r="8"/>
+    <circle cx="-10" cy="10" r="8"/>
+    <circle cx="10" cy="10" r="8"/>
+    <circle cx="0" cy="0" r="5" fill="url(#goldDecor)"/>
+  </g>
+  
+  <g transform="translate(650, 120)" fill="url(#redPaper)" opacity="0.8">
+    <circle cx="0" cy="0" r="12"/>
+    <circle cx="-8" cy="-8" r="6"/>
+    <circle cx="8" cy="-8" r="6"/>
+    <circle cx="-8" cy="8" r="6"/>
+    <circle cx="8" cy="8" r="6"/>
+    <circle cx="0" cy="0" r="4" fill="url(#goldDecor)"/>
+  </g>
+  
+  <!-- 传统印章 -->
+  <g transform="translate(50, 50)">
+    <rect x="0" y="0" width="60" height="60" fill="#8B0000" rx="5"/>
+    <rect x="5" y="5" width="50" height="50" fill="none" stroke="#FFD700" stroke-width="2" rx="3"/>
+    
+    <!-- 印章文字 (剪纸) -->
+    <g fill="#FFD700" font-family="serif" font-size="14" text-anchor="middle">
+      <text x="30" y="25">剪</text>
+      <text x="30" y="45">纸</text>
+    </g>
+  </g>
+</svg>

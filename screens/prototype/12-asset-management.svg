@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000" dominant-baseline="middle">9:41</text>
+  <g transform="translate(310, 16)">
+    <rect width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="22" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <rect x="44" y="0" width="15" height="6" rx="1" fill="#000000"/>
+    <circle cx="30" cy="0" r="6" stroke="#000000" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <g transform="translate(20, 62)">
+    <path d="M8 16L16 8L8 0" stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="187.5" y="78" font-family="Arial" font-size="18" font-weight="bold" fill="#333333" text-anchor="middle" dominant-baseline="middle">我的资产</text>
+  <g transform="translate(330, 62)">
+    <circle cx="8" cy="8" r="8" fill="#E6F7FF"/>
+    <path d="M5 8L8 11L11 5" stroke="#1890FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- 资产概览卡片 -->
+  <g transform="translate(20, 120)">
+    <rect width="335" height="120" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 2px 12px rgba(0, 0, 0, 0.06))"/>
+    <text x="20" y="25" font-family="Arial" font-size="16" font-weight="bold" fill="#333333" dominant-baseline="middle">资产概览</text>
+    
+    <!-- 总价值 -->
+    <g transform="translate(20, 35)">
+      <text x="0" y="20" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">总资产价值</text>
+      <text x="0" y="45" font-family="Arial" font-size="28" font-weight="bold" fill="#333333" dominant-baseline="middle">¥45,678.90</text>
+      <text x="150" y="45" font-family="Arial" font-size="14" fill="#52C41A" dominant-baseline="middle">+5.2%</text>
+    </g>
+    
+    <!-- 资产数量 -->
+    <g transform="translate(20, 85)">
+      <text x="0" y="15" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">持有资产</text>
+      <text x="80" y="15" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">5种</text>
+      <text x="150" y="15" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">总通证</text>
+      <text x="210" y="15" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">12,450枚</text>
+    </g>
+  </g>
+
+  <!-- 筛选和排序 -->
+  <g transform="translate(20, 260)">
+    <rect width="100" height="32" rx="16" fill="#E6F7FF" stroke="#1890FF" stroke-width="1"/>
+    <text x="50" y="21" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle" dominant-baseline="middle">全部资产</text>
+    
+    <rect x="115" width="80" height="32" rx="16" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+    <text x="155" y="21" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle" dominant-baseline="middle">苏绣类</text>
+    
+    <rect x="210" width="80" height="32" rx="16" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+    <text x="250" y="21" font-family="Arial" font-size="12" fill="#666666" text-anchor="middle" dominant-baseline="middle">古琴类</text>
+    
+    <g transform="translate(305, 8)">
+      <rect width="30" height="16" rx="8" fill="#F5F5F5"/>
+      <path d="M8 6L15 10L22 6" stroke="#666666" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+
+  <!-- 资产列表 -->
+  <g transform="translate(20, 310)">
+    <!-- 苏绣花鸟图轴通证 -->
+    <rect width="335" height="80" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 1px 6px rgba(0, 0, 0, 0.04))"/>
+    <g transform="translate(15, 15)">
+      <rect width="50" height="50" rx="8" fill="#E6F7FF"/>
+      <path d="M25 15L35 25L25 35L15 25L25 15Z" fill="#1890FF"/>
+      <text x="70" y="18" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">苏绣花鸟图轴通证</text>
+      <text x="70" y="35" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">SSHT2024 • 持有: 286,500枚</text>
+      <text x="70" y="50" font-family="Arial" font-size="12" fill="#52C41A" dominant-baseline="middle">¥286,500.00 (+2.1%)</text>
+      <g transform="translate(280, 20)">
+        <circle cx="10" cy="10" r="10" fill="#52C41A"/>
+        <path d="M6 10L9 13L14 7" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+
+    <!-- 古琴雅韵通证 -->
+    <rect y="90" width="335" height="80" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 1px 6px rgba(0, 0, 0, 0.04))"/>
+    <g transform="translate(15, 105)">
+      <rect width="50" height="50" rx="8" fill="#FFF7E6"/>
+      <circle cx="25" cy="25" r="15" fill="#FA8C16"/>
+      <text x="70" y="18" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">古琴雅韵通证</text>
+      <text x="70" y="35" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">GQYY2024 • 持有: 150,000枚</text>
+      <text x="70" y="50" font-family="Arial" font-size="12" fill="#52C41A" dominant-baseline="middle">¥150,000.00 (+1.8%)</text>
+      <g transform="translate(280, 20)">
+        <circle cx="10" cy="10" r="10" fill="#52C41A"/>
+        <path d="M6 10L9 13L14 7" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+
+    <!-- 木雕艺术通证 -->
+    <rect y="180" width="335" height="80" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 1px 6px rgba(0, 0, 0, 0.04))"/>
+    <g transform="translate(15, 195)">
+      <rect width="50" height="50" rx="8" fill="#F6FFED"/>
+      <rect x="15" y="15" width="20" height="20" rx="4" fill="#52C41A"/>
+      <text x="70" y="18" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">木雕艺术通证</text>
+      <text x="70" y="35" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">MDYS2024 • 持有: 80,000枚</text>
+      <text x="70" y="50" font-family="Arial" font-size="12" fill="#F5222D" dominant-baseline="middle">¥79,200.00 (-1.0%)</text>
+      <g transform="translate(280, 20)">
+        <circle cx="10" cy="10" r="10" fill="#52C41A"/>
+        <path d="M6 10L9 13L14 7" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+
+    <!-- 景泰蓝工艺通证 -->
+    <rect y="270" width="335" height="80" rx="12" fill="#FFFFFF" filter="drop-shadow(0px 1px 6px rgba(0, 0, 0, 0.04))"/>
+    <g transform="translate(15, 285)">
+      <rect width="50" height="50" rx="8" fill="#F0F5FF"/>
+      <circle cx="25" cy="25" r="12" fill="#722ED1"/>
+      <text x="70" y="18" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" dominant-baseline="middle">景泰蓝工艺通证</text>
+      <text x="70" y="35" font-family="Arial" font-size="12" fill="#666666" dominant-baseline="middle">JTLGY2024 • 持有: 45,000枚</text>
+      <text x="70" y="50" font-family="Arial" font-size="12" fill="#52C41A" dominant-baseline="middle">¥46,800.00 (+3.2%)</text>
+      <g transform="translate(280, 20)">
+        <circle cx="10" cy="10" r="10" fill="#FA8C16"/>
+        <text x="10" y="14" font-family="Arial" font-size="8" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">!</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 快速操作 -->
+  <g transform="translate(30, 650)">
+    <rect width="100" height="40" rx="20" fill="#FFFFFF" stroke="#1890FF" stroke-width="1"/>
+    <text x="50" y="25" font-family="Arial" font-size="14" font-weight="500" fill="#1890FF" text-anchor="middle" dominant-baseline="middle">转账</text>
+    
+    <rect x="115" width="100" height="40" rx="20" fill="#FFFFFF" stroke="#52C41A" stroke-width="1"/>
+    <text x="165" y="25" font-family="Arial" font-size="14" font-weight="500" fill="#52C41A" text-anchor="middle" dominant-baseline="middle">兑换</text>
+    
+    <rect x="230" width="85" height="40" rx="20" fill="#1890FF"/>
+    <text x="272.5" y="25" font-family="Arial" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">详情</text>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="732" width="375" height="80" fill="#FFFFFF"/>
+  <g transform="translate(50 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <path d="M8 12L15 8L22 12V20H8V12Z" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle" dominant-baseline="middle">首页</text>
+  </g>
+  <g transform="translate(130 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <rect x="8" y="8" width="14" height="14" rx="2" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle" dominant-baseline="middle">市场</text>
+  </g>
+  <g transform="translate(210 752)">
+    <circle cx="15" cy="15" r="15" fill="#1890FF"/>
+    <path d="M8 15L22 15M15 8L15 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#1890FF" text-anchor="middle" dominant-baseline="middle">资产</text>
+  </g>
+  <g transform="translate(290 752)">
+    <circle cx="15" cy="15" r="15" fill="#E6E8EB"/>
+    <circle cx="15" cy="10" r="4" fill="#86909C"/>
+    <rect x="12" y="18" width="6" height="6" rx="2" fill="#86909C"/>
+    <text x="15" y="42" font-family="Arial" font-size="10" fill="#86909C" text-anchor="middle" dominant-baseline="middle">我的</text>
+  </g>
+</svg>

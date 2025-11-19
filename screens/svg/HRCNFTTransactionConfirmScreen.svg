@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:41</text>
+  <path d="M310 18H325V24H310V18Z" fill="#000000"/>
+  <path d="M332 18H347V24H332V18Z" fill="#000000"/>
+  <path d="M354 18H369V24H354V18Z" fill="#000000"/>
+  <circle cx="340" cy="16" r="6" stroke="#000000" stroke-width="2"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">购买确认</text>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- NFT信息卡片 -->
+  <g transform="translate(20 120)">
+    <rect width="335" height="580" rx="16" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+
+    <!-- NFT图片 -->
+    <rect x="30" y="30" width="120" height="120" rx="10" fill="#E6F7FF"/>
+    <text x="90" y="80" font-family="Arial" font-size="24" font-weight="bold" fill="#1890FF" text-anchor="middle">苏绣</text>
+    <text x="90" y="110" font-family="Arial" font-size="14" fill="#1890FF" text-anchor="middle">《牡丹图》</text>
+
+    <!-- NFT名称 -->
+    <text x="170" y="60" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">苏绣非遗传承人作品</text>
+
+    <!-- 作者信息 -->
+    <text x="170" y="90" font-family="Arial" font-size="14" fill="#666666">作者: 张明</text>
+
+    <!-- NFT编号 -->
+    <text x="170" y="120" font-family="Arial" font-size="14" fill="#666666">编号: HRC-NFT-2023-001</text>
+
+    <!-- 价格信息 -->
+    <rect x="30" y="170" width="275" height="60" rx="10" fill="#F0F2F5"/>
+    <text x="40" y="195" font-family="Arial" font-size="14" fill="#666666">NFT价格</text>
+    <text x="40" y="220" font-family="Arial" font-size="24" font-weight="bold" fill="#333333">15,800 USDT</text>
+
+    <!-- 支付方式 -->
+    <text x="30" y="260" font-family="Arial" font-size="14" fill="#666666">支付方式</text>
+    <rect x="30" y="270" width="275" height="50" rx="10" fill="#F0F2F5"/>
+    <text x="40" y="300" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">USDT</text>
+    <path d="M280 300L290 300M285 295L285 305" stroke="#666666" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- 手续费信息 -->
+    <rect x="30" y="340" width="275" height="50" rx="10" fill="#F0F2F5"/>
+    <text x="40" y="365" font-family="Arial" font-size="14" fill="#666666">手续费</text>
+    <text x="40" y="390" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">0.1% (15.8 USDT)</text>
+
+    <!-- 总额信息 -->
+    <rect x="30" y="410" width="275" height="50" rx="10" fill="#FFF7E0"/>
+    <text x="40" y="435" font-family="Arial" font-size="14" fill="#666666">应付总额</text>
+    <text x="40" y="460" font-family="Arial" font-size="16" font-weight="bold" fill="#333333">15,815.8 USDT</text>
+
+    <!-- 风险提示 -->
+    <rect x="30" y="480" width="275" height="70" rx="10" fill="#FFF1F0"/>
+    <text x="40" y="505" font-family="Arial" font-size="14" fill="#F5222D">风险提示:</text>
+    <text x="40" y="525" font-family="Arial" font-size="14" fill="#F5222D">1. NFT交易具有唯一性，一旦购买</text>
+    <text x="40" y="545" font-family="Arial" font-size="14" fill="#F5222D">   成功概不退款</text>
+    <text x="40" y="565" font-family="Arial" font-size="14" fill="#F5222D">2. 请确认NFT信息无误后再提交订单</text>
+  </g>
+
+  <!-- 确认按钮 -->
+  <rect x="20" y="720" width="335" height="50" rx="25" fill="#1890FF"/>
+  <text x="187.5" y="750" font-family="Arial" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">确认购买</text>
+
+  <!-- 底部导航栏 -->
+  <rect y="790" width="375" height="22" fill="#FFFFFF"/>
+</svg>

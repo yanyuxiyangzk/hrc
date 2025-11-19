@@ -1,0 +1,957 @@
+import 'package:flutter/material.dart';
+import 'package:hrcapp/app_routes.dart';
+import 'dart:async';
+import '../../utils/theme_colors.dart';
+import 'package:cached_network_image/cached_network_image.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
+class AssetMarketScreen extends StatefulWidget {
+  const AssetMarketScreen({super.key});
+
+  @override
+  _AssetMarketScreenState createState() => _AssetMarketScreenState();
+}
+
+class _AssetMarketScreenState extends State<AssetMarketScreen> {
+  String _selectedCategory = '全部资产';
+  List<Map<String, dynamic>> _assets = [];
+  PageController _bannerController = PageController(initialPage: 0);
+  int _currentBannerIndex = 0;
+  Timer? _bannerTimer;
+  final List<Map<String, String>> _bannerImages = [
+    {
+      'url': 'assets/images/suzhou_embroidery.svg',
+      'title': '苏绣艺术',
+      'description': '传承千年的刺绣技艺，针针见匠心'
+    },
+    {
+      'url': 'assets/images/guqin_music.svg',
+      'title': '古琴音乐', 
+      'description': '传统乐器的悠扬旋律，弦弦诉古韵'
+    },
+    {
+      'url': 'assets/images/wood_carving.svg',
+      'title': '木雕工艺',
+      'description': '匠心独运的雕刻艺术，刀刀显神韵'
+    },
+    {
+      'url': 'assets/images/ceramic_culture.svg',
+      'title': '陶瓷文化',
+      'description': '千年瓷都的艺术传承，泥火成瑰宝'
+    },
+  ];
+
+
+
+  @override
+  void initState() {
+    super.initState();
+    // 模拟资产数据
+    _assets = [
+      {
+        'name': '苏绣币',
+        'description': '苏州传统工艺绣品资产数字化',
+        'exchangeRate': '1苏绣币 = 1幅精选苏绣作品',
+        'price': '3,500.00',
+        'change': '+12.5%',
+        'isUp': true,
+        'imageUrl': 'https://picsum.photos/id/1/300/300',
+      },
+      {
+        'name': '古琴币',
+        'description': '中国传统民族乐器资产数字化',
+        'exchangeRate': '1古琴币 = 1把精品古琴',
+        'price': '2,800.00',
+        'change': '+8.3%',
+        'isUp': true,
+        'imageUrl': 'https://picsum.photos/id/2/300/300',
+      },
+      {
+        'name': '木雕币',
+        'description': '传统木雕工艺作品资产数字化',
+        'exchangeRate': '1木雕币 = 1件精美木雕',
+        'price': '1,200.00',
+        'change': '-3.1%',
+        'isUp': false,
+        'imageUrl': 'https://picsum.photos/id/3/300/300',
+      },
+      {
+        'name': '剪纸币',
+        'description': '中国传统剪纸艺术资产数字化',
+        'exchangeRate': '1剪纸币 = 1套精品剪纸',
+        'price': '850.00',
+        'change': '+5.2%',
+        'isUp': true,
+        'imageUrl': 'https://picsum.photos/id/4/300/300',
+      },
+      {
+        'name': '陶瓷币',
+        'description': '景德镇传统陶瓷艺术资产数字化',
+        'exchangeRate': '1陶瓷币 = 1件精美陶瓷',
+        'price': '1,900.00',
+        'change': '-1.7%',
+        'isUp': false,
+        'imageUrl': 'https://picsum.photos/id/5/300/300',
+      },
+    ];
+    
+    // 启动自动轮播
+    _startBannerTimer();
+  }
+
+  // 启动自动轮播计时器
+  void _startBannerTimer() {
+    _bannerTimer = Timer.periodic(const Duration(seconds: 5), (timer) {
+      if (_bannerController.page != null) {
+        int nextIndex = (_bannerController.page!.toInt() + 1) % _bannerImages.length;
+        _bannerController.animateToPage(
+          nextIndex,
+          duration: const Duration(milliseconds: 500),
+          curve: Curves.easeInOut,
+        );
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _bannerTimer?.cancel();
+    _bannerController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('非遗资产市场'),
+        backgroundColor: ThemeColors.primary,
+        elevation: 0,
+        centerTitle: true,
+        leading: IconButton(
+          icon: const Icon(Icons.arrow_back_ios, size: 16, color: Colors.white),
+          onPressed: () {
+            Navigator.pop(context);
+          },
+        ),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.search, size: 16, color: Colors.white),
+            onPressed: () {
+              // 搜索按钮逻辑
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.notifications, size: 16, color: Colors.white),
+            onPressed: () {
+              // 通知按钮逻辑
+            },
+          ),
+          const SizedBox(width: 8),
+        ],
+      ),
+      body: SafeArea(
+        child: SingleChildScrollView(
+          child: Column(
+            children: [
+              // Banner轮播图
+              _buildBannerCarousel(),
+              
+              // 平台统计数据
+              _buildStatisticsSection(),
+              
+              // 功能模块按钮
+              _buildModuleEntries(),
+              
+              // 消息公告
+              _buildAnnouncementBanner(),
+              
+              // 搜索栏
+              Padding(
+                padding: const EdgeInsets.all(16.0),
+                child: Container(
+                  height: 44,
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFF5F5F5),
+                    borderRadius: BorderRadius.circular(22),
+                  ),
+                  child: TextField(
+                    decoration: InputDecoration(
+                      hintText: '搜索非遗资产',
+                      prefixIcon: const Icon(Icons.search, size: 16, color: Color(0xFF999999)),
+                      border: InputBorder.none,
+                      contentPadding: const EdgeInsets.symmetric(vertical: 12),
+                    ),
+                  ),
+                ),
+              ),
+
+              // 资产分类标签
+              SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 16.0),
+                  child: Row(
+                    children: [
+                      _buildCategoryChip('全部资产'),
+                      _buildCategoryChip('苏绣'),
+                      _buildCategoryChip('古琴'),
+                      _buildCategoryChip('木雕'),
+                      _buildCategoryChip('陶瓷'),
+                      _buildCategoryChip('更多', isMore: true),
+                    ],
+                  ),
+                ),
+              ),
+
+              // 资产列表
+              Column(
+                children: _filteredAssets().map((asset) {
+                  return _buildAssetCard(asset, context);
+                }).toList(),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+
+  // 平台统计数据组件
+  Widget _buildStatisticsSection() {
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 8.0),
+      padding: const EdgeInsets.all(20.0),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withOpacity(0.05),
+            blurRadius: 10,
+            offset: const Offset(0, 2),
+          ),
+        ],
+      ),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              Icon(
+                Icons.trending_up,
+                size: 20,
+                color: ThemeColors.primary,
+              ),
+              const SizedBox(width: 8),
+              Text(
+                '平台数据',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                  color: ThemeColors.textPrimary,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          Row(
+            children: [
+              Expanded(
+                child: _buildStatCard('1,234', '注册用户', Icons.people),
+              ),
+              Expanded(
+                child: _buildStatCard('567', '非遗作品', Icons.palette),
+              ),
+              Expanded(
+                child: _buildStatCard('89', '传承人', Icons.person_pin),
+              ),
+              Expanded(
+                child: _buildStatCard('¥2.3M', '交易总额', Icons.monetization_on),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  // 统计卡片组件
+  Widget _buildStatCard(String value, String label, IconData icon) {
+    return Column(
+      children: [
+        Icon(
+          icon,
+          size: 24,
+          color: ThemeColors.primary,
+        ),
+        const SizedBox(height: 8),
+        Text(
+          value,
+          style: TextStyle(
+            fontSize: 18,
+            fontWeight: FontWeight.bold,
+            color: ThemeColors.textPrimary,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          label,
+          style: TextStyle(
+            fontSize: 12,
+            color: ThemeColors.textSecondary,
+          ),
+        ),
+      ],
+    );
+  }
+
+  // 功能模块按钮组件
+  Widget _buildModuleEntries() {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 16.0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            '功能服务',
+            style: TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.bold,
+              color: ThemeColors.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 16),
+          Row(
+            children: [
+              Expanded(
+                child: _buildModuleButton('上链', Icons.link, 0, () {
+                  Navigator.pushNamed(context, '/digitization');
+                }),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: _buildModuleButton('基金', Icons.trending_up, 1, () {
+                  Navigator.pushNamed(context, '/foundation');
+                }),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: _buildModuleButton('大厅', Icons.account_balance, 2, () {
+                  Navigator.pushNamed(context, AppRoutes.heritageExhibition);
+                }),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: _buildModuleButton('慈善', Icons.favorite_outline, 3, () {
+                  Navigator.pushNamed(context, '/charity');
+                }),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  // 单个模块按钮组件
+  Widget _buildModuleButton(String title, IconData iconData, int index, [Function()? onTap]) {
+    final List<Color> moduleColors = [
+      ThemeColors.primary,
+      ThemeColors.secondary,
+      ThemeColors.accent,
+      ThemeColors.warning,
+    ];
+    
+    final color = moduleColors[index % moduleColors.length];
+    
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        height: 80,
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [
+              color.withOpacity(0.12),
+              color.withOpacity(0.06),
+            ],
+          ),
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(
+            color: color.withOpacity(0.25),
+            width: 1,
+          ),
+          boxShadow: [
+            BoxShadow(
+              color: color.withOpacity(0.08),
+              blurRadius: 6,
+              offset: const Offset(0, 2),
+            ),
+          ],
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Container(
+              width: 32,
+              height: 32,
+              decoration: BoxDecoration(
+                color: color.withOpacity(0.2),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Icon(
+                iconData,
+                size: 18,
+                color: color,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              title,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: ThemeColors.textPrimary,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+
+
+  // Banner轮播图组件
+  Widget _buildBannerCarousel() {
+    return Container(
+      height: 180,
+      margin: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 8.0),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withOpacity(0.1),
+            blurRadius: 10,
+            offset: const Offset(0, 4),
+          ),
+        ],
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(16),
+        child: Stack(
+          children: [
+            PageView(
+              controller: _bannerController,
+              children: _bannerImages.map((banner) {
+                return _buildBannerItem(
+                  imageUrl: banner['url']!,
+                  title: banner['title']!,
+                  description: banner['description']!,
+                );
+              }).toList(),
+              onPageChanged: (index) {
+                setState(() {
+                  _currentBannerIndex = index;
+                });
+              },
+            ),
+            // 页面指示器
+            Positioned(
+              bottom: 12,
+              left: 0,
+              right: 0,
+              child: Center(
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: List.generate(
+                    _bannerImages.length,
+                    (index) => Container(
+                      width: 8,
+                      height: 8,
+                      margin: const EdgeInsets.symmetric(horizontal: 4),
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: index == _currentBannerIndex
+                            ? ThemeColors.primary
+                            : Colors.white.withOpacity(0.5),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  // 单个Banner项组件
+  Widget _buildBannerItem({
+    required String imageUrl,
+    required String title,
+    required String description,
+  }) {
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(16),
+        child: Stack(
+          children: [
+            // SVG背景图片
+            Positioned.fill(
+              child: SvgPicture.asset(
+                imageUrl,
+                fit: BoxFit.cover,
+              ),
+            ),
+            // 渐变遮罩层
+            Container(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    Colors.transparent,
+                    Colors.black.withOpacity(0.2),
+                    Colors.black.withOpacity(0.6),
+                  ],
+                ),
+              ),
+            ),
+            // 装饰性背景元素
+            Positioned(
+              top: 20,
+              right: 20,
+              child: Container(
+                width: 60,
+                height: 60,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Colors.white.withOpacity(0.1),
+                  border: Border.all(
+                    color: Colors.white.withOpacity(0.3),
+                    width: 1,
+                  ),
+                ),
+                child: Icon(
+                  Icons.auto_awesome,
+                  color: Colors.white.withOpacity(0.8),
+                  size: 24,
+                ),
+              ),
+            ),
+            // 主要内容
+            Positioned(
+              bottom: 0,
+              left: 0,
+              right: 0,
+              child: Container(
+                padding: const EdgeInsets.all(20.0),
+                decoration: BoxDecoration(
+                  borderRadius: const BorderRadius.only(
+                    bottomLeft: Radius.circular(16),
+                    bottomRight: Radius.circular(16),
+                  ),
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      Colors.transparent,
+                      Colors.black.withOpacity(0.9),
+                    ],
+                  ),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 4,
+                          ),
+                          decoration: BoxDecoration(
+                            color: ThemeColors.primary.withOpacity(0.9),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          child: const Text(
+                            '非遗精品',
+                            style: TextStyle(
+                              fontSize: 10,
+                              fontWeight: FontWeight.w600,
+                              color: Colors.white,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.white,
+                        shadows: [
+                          Shadow(
+                            offset: Offset(0, 1),
+                            blurRadius: 3,
+                            color: Colors.black54,
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      description,
+                      style: TextStyle(
+                        fontSize: 14,
+                        color: Colors.white.withOpacity(0.9),
+                        height: 1.3,
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 12,
+                            vertical: 6,
+                          ),
+                          decoration: BoxDecoration(
+                            color: Colors.white.withOpacity(0.2),
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(
+                              color: Colors.white.withOpacity(0.3),
+                              width: 1,
+                            ),
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(
+                                Icons.visibility,
+                                size: 14,
+                                color: Colors.white.withOpacity(0.9),
+                              ),
+                              const SizedBox(width: 4),
+                              Text(
+                                '查看详情',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w500,
+                                  color: Colors.white.withOpacity(0.9),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  // 消息公告横幅组件
+  Widget _buildAnnouncementBanner() {
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 8.0),
+      padding: const EdgeInsets.all(12.0),
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [
+            ThemeColors.primary.withOpacity(0.1),
+            ThemeColors.secondary.withOpacity(0.1),
+          ],
+        ),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(
+          color: ThemeColors.primary.withOpacity(0.2),
+          width: 1,
+        ),
+      ),
+      child: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.all(6),
+            decoration: BoxDecoration(
+              color: ThemeColors.primary.withOpacity(0.2),
+              borderRadius: BorderRadius.circular(8),
+            ),
+            child: Icon(
+              Icons.campaign,
+              size: 16,
+              color: ThemeColors.primary,
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Text(
+              '🎉 新用户注册即送100非遗币，快来体验数字化非遗资产交易！',
+              style: TextStyle(
+                fontSize: 13,
+                color: ThemeColors.textPrimary,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+          ),
+          Icon(
+            Icons.arrow_forward_ios,
+            size: 12,
+            color: ThemeColors.textSecondary,
+          ),
+        ],
+      ),
+    );
+  }
+
+  // 分类标签组件
+  Widget _buildCategoryChip(String category, {bool isMore = false}) {
+    bool isSelected = _selectedCategory == category;
+    return GestureDetector(
+      onTap: () {
+        setState(() {
+          _selectedCategory = category;
+        });
+      },
+      child: Container(
+        margin: const EdgeInsets.only(right: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        decoration: BoxDecoration(
+          color: isSelected ? ThemeColors.primary : Colors.transparent,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(
+            color: isSelected ? ThemeColors.primary : ThemeColors.textSecondary.withOpacity(0.3),
+            width: 1,
+          ),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              category,
+              style: TextStyle(
+                color: isSelected ? Colors.white : ThemeColors.textSecondary,
+                fontSize: 14,
+                fontWeight: isSelected ? FontWeight.w600 : FontWeight.normal,
+              ),
+            ),
+            if (isMore) ..[
+              const SizedBox(width: 4),
+              Icon(
+                Icons.keyboard_arrow_down,
+                size: 16,
+                color: isSelected ? Colors.white : ThemeColors.textSecondary,
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  // 过滤资产列表
+  List<Map<String, dynamic>> _filteredAssets() {
+    if (_selectedCategory == '全部资产') {
+      return _assets;
+    }
+    return _assets.where((asset) {
+      String assetName = asset['name'] as String;
+      return assetName.contains(_selectedCategory.replaceAll('币', ''));
+    }).toList();
+  }
+
+  // 资产卡片组件
+  Widget _buildAssetCard(Map<String, dynamic> asset, BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 6.0),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withOpacity(0.04),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
+          ),
+        ],
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(16),
+          onTap: () {
+            // 点击资产卡片的逻辑
+          },
+          child: Padding(
+            padding: const EdgeInsets.all(16.0),
+            child: Row(
+              children: [
+                // 资产图片
+                Container(
+                  width: 60,
+                  height: 60,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(12),
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.black.withOpacity(0.1),
+                        blurRadius: 4,
+                        offset: const Offset(0, 2),
+                      ),
+                    ],
+                  ),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(12),
+                    child: CachedNetworkImage(
+                      imageUrl: asset['imageUrl'],
+                      fit: BoxFit.cover,
+                      placeholder: (context, url) => Container(
+                        color: Colors.grey[200],
+                        child: const Center(
+                          child: CircularProgressIndicator(strokeWidth: 2),
+                        ),
+                      ),
+                      errorWidget: (context, url, error) => Container(
+                        color: Colors.grey[200],
+                        child: Icon(
+                          Icons.image_not_supported,
+                          color: Colors.grey[400],
+                          size: 24,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 16),
+                
+                // 资产信息
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Text(
+                            asset['name'],
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                              color: ThemeColors.textPrimary,
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 6,
+                              vertical: 2,
+                            ),
+                            decoration: BoxDecoration(
+                              color: ThemeColors.primary.withOpacity(0.1),
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: Text(
+                              '热门',
+                              style: TextStyle(
+                                fontSize: 10,
+                                fontWeight: FontWeight.w600,
+                                color: ThemeColors.primary,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        asset['description'],
+                        style: TextStyle(
+                          fontSize: 12,
+                          color: ThemeColors.textSecondary,
+                          height: 1.3,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        asset['exchangeRate'],
+                        style: TextStyle(
+                          fontSize: 11,
+                          color: ThemeColors.textSecondary.withOpacity(0.8),
+                          fontStyle: FontStyle.italic,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ],
+                  ),
+                ),
+                
+                // 价格和涨跌幅
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    Text(
+                      '¥${asset['price']}',
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        color: ThemeColors.textPrimary,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: asset['isUp'] 
+                            ? ThemeColors.success.withOpacity(0.1)
+                            : ThemeColors.error.withOpacity(0.1),
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            asset['isUp'] ? Icons.trending_up : Icons.trending_down,
+                            size: 12,
+                            color: asset['isUp'] ? ThemeColors.success : ThemeColors.error,
+                          ),
+                          const SizedBox(width: 2),
+                          Text(
+                            asset['change'],
+                            style: TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.w600,
+                              color: asset['isUp'] ? ThemeColors.success : ThemeColors.error,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+  <!-- 背景 -->
+  <rect width="375" height="812" fill="#F8F9FA"/>
+
+  <!-- 状态栏 -->
+  <rect width="375" height="44" fill="#FFFFFF"/>
+  <text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#000000">9:41</text>
+  <path d="M310 18H325V24H310V18Z" fill="#000000"/>
+  <path d="M332 18H347V24H332V18Z" fill="#000000"/>
+  <path d="M354 18H369V24H354V18Z" fill="#000000"/>
+  <circle cx="340" cy="16" r="6" stroke="#000000" stroke-width="2"/>
+
+  <!-- 导航栏 -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle">非遗资产市场</text>
+  <path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="347" cy="67" r="20" fill="#E6F7FF"/>
+  <path d="M340 60L347 67L340 74" stroke="#1890FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M354 60L347 67L354 74" stroke="#1890FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 搜索栏 -->
+  <rect x="20" y="116" width="335" height="40" rx="20" fill="#F0F2F5"/>
+  <circle cx="40" cy="136" r="12" fill="#C9CDD4"/>
+  <path d="M50 136L60 146" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="70" y="139" font-family="Arial" font-size="14" fill="#86909C">搜索非遗资产或稳定币</text>
+
+  <!-- 分类筛选 -->
+  <g transform="translate(20 176)">
+    <rect width="335" height="40" rx="6" fill="#FFFFFF"/>
+    <text x="20" y="25" font-family="Arial" font-size="14" font-weight="bold" fill="#1890FF">全部资产</text>
+    <text x="80" y="25" font-family="Arial" font-size="14" fill="#666666">苏绣</text>
+    <text x="130" y="25" font-family="Arial" font-size="14" fill="#666666">古琴</text>
+    <text x="180" y="25" font-family="Arial" font-size="14" fill="#666666">木雕</text>
+    <text x="230" y="25" font-family="Arial" font-size="14" fill="#666666">陶瓷</text>
+    <text x="280" y="25" font-family="Arial" font-size="14" fill="#666666">更多</text>
+    <circle cx="20" cy="36" r="3" fill="#1890FF"/>
+  </g>
+
+  <!-- 资产列表 -->
+  <g transform="translate(20 236)">
+    <!-- 苏绣资产 -->
+    <rect width="335" height="120" rx="12" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="15" width="90" height="90" rx="8" fill="#F5F5F5"/>
+    <path d="M35 40L55 60L35 80" stroke="#D4B16A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M45 30L65 50L45 70" stroke="#D4B16A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M55 40L75 60L55 80" stroke="#D4B16A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="120" y="40" font-family="Arial" font-size="18" font-weight="bold" fill="#333333">苏绣币</text>
+    <text x="120" y="65" font-family="Arial" font-size="14" fill="#666666">苏州刺绣艺术</text>
+    <text x="120" y="90" font-family="Arial" font-size="14" fill="#666666">1 苏绣币 = 2.3 木雕币</text>
+    <text x="260" y="40" font-family="Arial" font-size="18" font-weight="bold" fill="#1890FF">¥128.5</text>
+    <text x="260" y="65" font-family="Arial" font-size="14" fill="#52C41A">+2.7%</text>
+    <rect x="260" y="75" width="60" height="24" rx="12" fill="#1890FF"/>
+    <text x="290" y="90" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">兑换</text>
+
+    <!-- 古琴资产 -->
+    <rect y="135" width="335" height="120" rx="12" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="150" width="90" height="90" rx="8" fill="#F5F5F5"/>
+    <rect x="35" y="160" width="50" height="70" rx="3" fill="#8B4513"/>
+    <rect x="45" y="170" width="30" height="50" rx="2" fill="#A0522D"/>
+    <path d="M35 180L85 180" stroke="#D2B48C" stroke-width="1"/>
+    <path d="M35 200L85 200" stroke="#D2B48C" stroke-width="1"/>
+    <path d="M35 220L85 220" stroke="#D2B48C" stroke-width="1"/>
+    <text x="120" y="175" font-family="Arial" font-size="18" font-weight="bold" fill="#333333">古琴币</text>
+    <text x="120" y="200" font-family="Arial" font-size="14" fill="#666666">传统古琴艺术</text>
+    <text x="120" y="225" font-family="Arial" font-size="14" fill="#666666">1 古琴币 = 木材陈化价值 + 演出值(30%)</text>
+    <text x="260" y="175" font-family="Arial" font-size="18" font-weight="bold" fill="#1890FF">¥156.8</text>
+    <text x="260" y="200" font-family="Arial" font-size="14" fill="#52C41A">+5.3%</text>
+    <rect x="260" y="210" width="60" height="24" rx="12" fill="#1890FF"/>
+    <text x="290" y="225" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">兑换</text>
+
+    <!-- 木雕资产 -->
+    <rect y="270" width="335" height="120" rx="12" fill="#FFFFFF" shadow="0px 4px 20px rgba(0, 0, 0, 0.1)"/>
+    <rect x="15" y="285" width="90" height="90" rx="8" fill="#F5F5F5"/>
+    <rect x="35" y="295" width="50" height="70" rx="8" fill="#D2B48C"/>
+    <path d="M45 315L75 315" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <path d="M45 335L75 335" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <path d="M45 355L75 355" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <path d="M60 305L60 325" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <path d="M60 325L60 345" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <path d="M60 345L60 365" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+    <text x="120" y="310" font-family="Arial" font-size="18" font-weight="bold" fill="#333333">木雕币</text>
+    <text x="120" y="335" font-family="Arial" font-size="14" fill="#666666">传统木雕工艺</text>
+    <text x="120" y="360" font-family="Arial" font-size="14" fill="#666666">1 木雕币 = 55.8 元</text>
+    <text x="260" y="310" font-family="Arial" font-size="18" font-weight="bold" fill="#1890FF">¥55.8</text>
+    <text x="260" y="335" font-family="Arial" font-size="14" fill="#F5222D">-1.2%</text>
+    <rect x="260" y="345" width="60" height="24" rx="12" fill="#1890FF"/>
+    <text x="290" y="360" font-family="Arial" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">兑换</text>
+  </g>
+
+  <!-- 底部导航栏 -->
+  <rect y="732" width="375" height="80" fill="#FFFFFF"/>
+  <g transform="translate(50 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#1890FF"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle">市场</text>
+  </g>
+  <g transform="translate(130 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <path d="M10 10L20 10M15 5L15 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">交易</text>
+  </g>
+  <g transform="translate(210 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <path d="M5 15L25 15M15 5L15 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">资产</text>
+  </g>
+  <g transform="translate(290 752)">
+    <path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+    <circle cx="15" cy="10" r="5" fill="#FFFFFF"/>
+    <rect x="12" y="20" width="6" height="6" rx="2" fill="#FFFFFF"/>
+    <text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle">我的</text>
+  </g>
+</svg>

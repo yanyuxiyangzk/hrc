@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" fill="none">
+<!-- 背景 -->
+<rect width="375" height="812" fill="#F8F9FA"/><!-- 状态栏 -->
+<rect width="375" height="44" fill="#FFFFFF"/>
+<text x="28" y="28" font-family="Arial" font-size="14" font-weight="500" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">9:41</text>
+<path d="M310 18H325V24H310V18Z" fill="#333333"/>
+<path d="M332 18H347V24H332V18Z" fill="#333333"/>
+<path d="M354 18H369V24H354V18Z" fill="#333333"/>
+<circle cx="340" cy="16" r="6" stroke="#333333" stroke-width="2"/><!-- 导航栏 -->
+<rect y="44" width="375" height="56" fill="#FFFFFF"/>
+<text x="187.5" y="78" font-family="Arial" font-size="20" font-weight="bold" fill="#333333" text-anchor="middle" dominant-baseline="text-before-edge">评估标准</text>
+<path d="M28 67L18 57L28 47" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><!-- 评估标准内容 -->
+<g transform="translate(20 120)">
+<rect width="335" height="600" rx="12" fill="#FFFFFF"/><!-- 标准标题 -->
+  <text x="30" y="40" font-family="Arial" font-size="18" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">苏绣资产评估标准</text><!-- 一级指标 -->
+<rect x="20" y="60" width="295" height="40" rx="4" fill="#E6F7FF" ry="4"/>
+  <text x="40" y="85" font-family="Arial" font-size="16" font-weight="bold" fill="#1890FF" text-anchor="start" dominant-baseline="text-before-edge">1. 艺术价值 (40%)</text><!-- 二级指标 -->
+<text x="50" y="120" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">1.1 针法复杂度 (15%)</text>
+<text x="70" y="145" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 平针、齐针、乱针等多种针法的运用</text>
+  <text x="70" y="165" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 针法细腻程度和均匀度</text><text x="50" y="190" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">1.2 色彩运用 (10%)</text>
+<text x="70" y="215" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 色彩搭配的协调性和艺术性</text>
+  <text x="70" y="235" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 色彩的层次感和立体感</text><text x="50" y="260" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">1.3 题材与构图 (15%)</text>
+<text x="70" y="285" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 题材的文化内涵和艺术价值</text>
+  <text x="70" y="305" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 构图的合理性和美学效果</text><!-- 一级指标 -->
+<rect x="20" y="330" width="295" height="40" rx="4" fill="#E6F7FF" ry="4"/>
+  <text x="40" y="355" font-family="Arial" font-size="16" font-weight="bold" fill="#1890FF" text-anchor="start" dominant-baseline="text-before-edge">2. 历史价值 (30%)</text><!-- 二级指标 -->
+<text x="50" y="390" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">2.1 年代与传承 (15%)</text>
+<text x="70" y="415" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 作品的创作年代和历史背景</text>
+  <text x="70" y="435" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 传承脉络的清晰度和权威性</text><text x="50" y="460" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">2.2 稀有程度 (15%)</text>
+<text x="70" y="485" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 同类作品的存世数量</text>
+  <text x="70" y="505" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 作品的独特性和代表性</text><!-- 一级指标 -->
+<rect x="20" y="530" width="295" height="40" rx="4" fill="#E6F7FF" ry="4"/>
+  <text x="40" y="555" font-family="Arial" font-size="16" font-weight="bold" fill="#1890FF" text-anchor="start" dominant-baseline="text-before-edge">3. 保存状况 (30%)</text><!-- 二级指标 -->
+<text x="50" y="590" font-family="Arial" font-size="14" font-weight="bold" fill="#333333" text-anchor="start" dominant-baseline="text-before-edge">3.1 完整性 (15%)</text>
+<text x="70" y="615" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 作品的完整程度</text>
+  <text x="70" y="635" font-family="Arial" font-size="14" fill="#666666" text-anchor="start" dominant-baseline="text-before-edge">- 有无破损、褪色等问题</text><!-- 滚动条指示 -->
+<rect x="310" y="40" width="5" height="540" rx="4" fill="#E5E6EB" ry="4"/>
+<rect x="310" y="100" width="5" height="100" rx="4" fill="#1890FF" ry="4"/>
+</g><!-- 底部导航栏 -->
+<rect y="732" width="375" height="80" fill="#FFFFFF"/>
+<g transform="translate(50 752)">
+<path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#1890FF"/>
+<text x="15" y="42" font-family="Arial" font-size="12" fill="#1890FF" text-anchor="middle" dominant-baseline="text-before-edge">市场</text>
+</g>
+<g transform="translate(130 752)">
+<path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+<path d="M10 10L20 10M15 5L15 15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle" dominant-baseline="text-before-edge">交易</text>
+</g>
+<g transform="translate(210 752)">
+<path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+<path d="M5 15L25 15M15 5L15 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle" dominant-baseline="text-before-edge">资产</text>
+</g>
+<g transform="translate(290 752)">
+<path d="M15 0C23.2843 0 30 6.71573 30 15C30 23.2843 23.2843 30 15 30C6.71573 30 0 23.2843 0 15C0 6.71573 6.71573 0 15 0Z" fill="#C9CDD4"/>
+<circle cx="15" cy="10" r="5" fill="#FFFFFF"/>
+<rect x="12" y="20" width="6" height="6" rx="4" fill="#FFFFFF" ry="4"/>
+<text x="15" y="42" font-family="Arial" font-size="12" fill="#86909C" text-anchor="middle" dominant-baseline="text-before-edge">我的</text>
+</g>
+</svg>
